@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : 5 Md€ de plus attendus des taxes sur les transactions financières, soit tripler une taxe qui rapporte 2,5 Md€
+
+*LFI · Impôts · 30 novembre 2026 · [Contre-budget de LFI « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026, p. 14](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf)*
+
+**Ce qu'ils proposent.** Le contre-budget de LFI du 14 octobre 2026 annonce : « nous renforcerons l'arsenal antispéculation en augmentant les taxes sur les transactions financières (5 milliards d'euros), les rachats d'actions (2,5 milliards) et les crypto-actifs (1 milliard) » (p. 14). Le texte ne donne ni le nouveau taux, ni la nouvelle assiette.
+
+**Ce que disent les chiffres.** La taxe sur les transactions financières a rapporté 2,5 milliards d'euros en 2025, contre 1,9 milliard en 2024 (Cour des comptes, septembre 2026, synthèse p. 9). Son taux est passé de 0,2 % en 2012 à 0,3 % en janvier 2017, puis à 0,4 % en avril 2025. 5 milliards de plus porteraient la recette à 7,5 milliards : trois fois celle de 2025. En 2017, un taux relevé de 50 % a fait monter la recette de 54 %, de 947 millions à 1,46 milliard d'euros (synthèse p. 12). Tripler la recette par le seul taux voudrait donc dire le tripler, vers 1,2 %, si les volumes ne baissaient pas. Or, dans un modèle cité par la Cour, la recette est la plus haute vers 0,78 % (rapport p. 61). Au-delà, elle baisse. Reste l'assiette. Entre 2017 et 2025, 95 % des transactions déclarées ont été exonérées (synthèse p. 8). Taxer aussi les produits dérivés et les échanges dans la journée rapporterait au total entre 4 et 7 milliards selon certains travaux, contre 2,5 aujourd'hui (rapport p. 59). C'est 1,5 à 4,5 milliards de plus, moins que les 5 milliards de LFI. D'autres travaux, cités par la Cour, avancent une recette multipliée par quatre ou cinq, mais la Cour relève des obstacles juridiques, techniques et économiques à cet élargissement (rapport p. 59). La Cour conclut qu'elle « n'a pas identifié de voie évidente et praticable à court terme pour accroître ce produit » (rapport p. 13). Le taux français est déjà de 0,4 %, contre 0,2 % en Espagne (rapport p. 61). Francfort, Amsterdam et Luxembourg n'appliquent pas de taxe équivalente (synthèse p. 9).
+
+**Riposte 1 : le chiffre.** *La taxe rapporte 2,5 milliards ; LFI veut 5 milliards de plus, donc tripler la recette.*
+- **Accroche (0 à 3 s).** 5 milliards de plus avec la taxe sur les transactions financières. C'est possible ?
+- **Corps (3 à 24 s).** Aujourd'hui, cette taxe rapporte 2,5 milliards par an. LFI en attend 5 de plus, donc trois fois plus. Pour y arriver par le taux, il faudrait le tripler. La Cour des comptes cite un modèle où, au-delà de 0,78 %, la recette baisse.
+- **Chute (24 à 30 s).** Taxer la spéculation, pourquoi pas. La question à poser : avec quel taux, et sur quoi ?
+- **À l'écran.** « 2,5 milliards, LFI en veut 7,5 » ; en bas : Cour des comptes, septembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; un écran de cours de Bourse en arrière-plan.
+
+**Riposte 2 : l'exemple.** *La France taxe déjà à 0,4 %, deux fois plus que l'Espagne ; Francfort et Amsterdam ne taxent pas.*
+- **Accroche (0 à 3 s).** La France a déjà l'une des taxes les plus fortes d'Europe sur les achats d'actions.
+- **Corps (3 à 24 s).** Chez nous, c'est 0,4 %. En Espagne, 0,2 %. À Francfort ou à Amsterdam, aucune taxe équivalente. La Cour des comptes prévient : une hausse mal préparée peut faire fuir les transactions. Et faire baisser la recette au lieu de la monter.
+- **Chute (24 à 30 s).** Avant de tripler une taxe, demandons : que font nos voisins, et que perd-on ?
+- **À l'écran.** « France 0,4 %, Espagne 0,2 % » ; en bas : Cour des comptes, septembre 2026, p. 61.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; une carte de l'Europe posée sur un bureau, trois places financières entourées.
+
+**Riposte 3 : la meilleure alternative.** *Mieux collecter la taxe qui existe et étudier une assiette plus large à taux plus bas ; la proposition d'Édouard Philippe est à vérifier avec le programme.*
+- **Accroche (0 à 3 s).** Faire payer la finance, oui. Mais avec une taxe qui rapporte vraiment.
+- **Corps (3 à 24 s).** Aujourd'hui, 95 % des transactions déclarées sont exonérées. La Cour des comptes relève aussi des écarts de collecte inexpliqués. Elle juge qu'une assiette plus large, avec un taux plus bas, pèse moins sur l'économie.
+- **Chute (24 à 30 s).** D'abord bien collecter, ensuite élargir avec prudence. Notre proposition : à vérifier avec le programme.
+- **À l'écran.** « 95 % des transactions exonérées » ; en bas : Cour des comptes, septembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une calculatrice et un relevé de compte-titres sur la table.
+
+**Position d'Édouard.** À vérifier : aucune déclaration publique d'Édouard Philippe sur la taxe sur les transactions financières trouvée pendant cette veille.
+
+**Sources.** [LFI, contre-budget « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026, p. 14](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf) ; [Cour des comptes, « La taxe sur les transactions financières. Un équilibre délicat entre rendement et régulation », synthèse, septembre 2026, p. 8, 9 et 12](https://www.ccomptes.fr/sites/default/files/2026-09/20260910-synthese-Taxe-sur-les-transactions-financieres.pdf) ; [Cour des comptes, même rapport, septembre 2026, p. 13, 59 et 61](https://www.ccomptes.fr/sites/default/files/2026-09/20260910-Taxe-sur-les-transactions-financieres.pdf)
+
 ### LFI : une prime d'au moins 10 % du salaire si l'employeur ne prouve pas l'égalité, près de trois fois l'écart mesuré à poste égal
 
 *LFI · Salaires · 27 novembre 2026 · [Plan « Comment nous allons construire une société féministe et émancipatrice », mis en ligne le 25 novembre 2026, p. 23](https://melenchon2027.fr/wp-content/uploads/2026/11/PLAN-CONSTRUIRE-UNE-SOCIETE-FEMINISTE-ET-EMANCIPATRICE.pdf)*
