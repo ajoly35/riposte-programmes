@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### RN : une retraite par capitalisation qui promet 81 000 euros, soit un rendement de près de 6 % par an
+
+*RN · Retraites · 1er décembre 2026 · [Conférence de presse du RN du 17 novembre 2026, rapportée par LCP](https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut)*
+
+**Ce qu'ils proposent.** Le 17 novembre 2026, le RN a présenté un pilier de capitalisation obligatoire, pour les travailleurs de moins de 52 ans au 1er janvier 2028. Il serait financé par les cotisations du 1 % logement, celles du Fonds national d'aide au logement (Fnal) et la moitié de celles de la formation professionnelle, soit « un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel géré par la Caisse des dépôts et consignations, avec un rendement annuel moyen compris entre 4 et 6 % » (Euronews). Selon Jordan Bardella, cela fait 500 euros par an et par travailleur, et « un capital d'environ 81 000 euros » à la retraite pour qui commence à travailler en 2028 (Euronews). Le RN veut aussi s'appuyer sur « la vingtaine de milliards d'euros existants du Fonds de réserve pour les retraites » (LCP). Marine Le Pen annonce un fonds « de quasi 900 milliards d'euros en une génération » (LCP).
+
+**Ce que disent les chiffres.** 500 euros par an pendant 42 ans font 21 000 euros versés. Pour arriver à 81 000 euros, il faut un rendement de 5,7 % par an, chaque année, pendant 42 ans (calcul de cette veille). Au bas de la fourchette du RN, 4 %, le capital tombe à 52 400 euros. Le Fonds de réserve pour les retraites (FRR) est le placement public de long terme qui existe déjà. Sa performance annualisée depuis fin 2010 est de 4,4 % (FRR, rapport annuel 2025, p. 4 et 6). À 4,4 %, 500 euros par an pendant 42 ans donnent environ 58 000 euros, soit 23 000 de moins que la promesse. Les 20,7 milliards d'euros du FRR, à fin 2025, ne sont pas libres : le FRR doit verser 1,45 milliard d'euros par an à la Cades de 2025 à 2033 (rapport annuel 2025, p. 5). Après le versement de 2025, il reste donc 11,6 milliards à verser. Enfin, la cotisation Fnal des employeurs a rapporté 3,008 milliards d'euros en 2024. Elle sert à payer les aides au logement. Depuis 2025, elle va au budget de l'État, qui paie ces aides (Sénat, rapport sur le projet de loi de finances pour 2025). La reprendre, c'est 3 milliards à trouver ailleurs, ou des aides au logement en moins.
+
+**Riposte 1 : le chiffre.** *Pour transformer 500 euros par an en 81 000 euros, il faut près de 6 % par an pendant 42 ans.*
+- **Accroche (0 à 3 s).** 81 000 euros pour votre retraite. Voici le calcul caché derrière.
+- **Corps (3 à 24 s).** Le RN promet de placer 500 euros par an pour chacun. Sur 42 ans, cela fait 21 000 euros versés. Pour arriver à 81 000 euros, il faut gagner 5,7 % par an, chaque année.
+- **Chute (24 à 30 s).** Épargner pour sa retraite, bonne idée. Mais promettons ce que les marchés donnent vraiment.
+- **À l'écran.** « 21 000 € versés, 81 000 € promis » ; en bas : RN, 17 novembre 2026, via Euronews ; calcul.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une tirelire posée sur la table, une calculatrice à côté.
+
+**Riposte 2 : l'exemple.** *Le fonds public de retraite qui existe déjà a fait 4,4 % par an depuis 2010 ; à ce rythme, on obtient environ 58 000 euros.*
+- **Accroche (0 à 3 s).** La France a déjà un fonds de retraite placé en Bourse. Il rapporte combien ?
+- **Corps (3 à 24 s).** C'est le Fonds de réserve pour les retraites. Depuis 2010, il a fait 4,4 % par an. À ce rythme, les 500 euros annuels du RN donnent environ 58 000 euros, pas 81 000.
+- **Chute (24 à 30 s).** Une bonne réforme part des résultats connus. La question à poser : pourquoi promettre plus ?
+- **À l'écran.** « 4,4 % par an depuis 2010 » ; en bas : FRR, rapport annuel 2025.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; deux piles de pièces, l'une de 58, l'autre de 81, avec des étiquettes.
+
+**Riposte 3 : la meilleure alternative.** *Une capitalisation en complément, avec un versement de l'État pour chaque jeune, sans prendre l'argent qui paie les aides au logement ; le financement est à vérifier avec le programme.*
+- **Accroche (0 à 3 s).** Pour financer cette épargne, le RN prend l'argent des aides au logement.
+- **Corps (3 à 24 s).** La cotisation Fnal des employeurs rapporte 3 milliards par an. Elle sert aujourd'hui à payer les aides au logement. Si on la déplace, il faut trouver ces 3 milliards ailleurs, ou baisser les aides.
+- **Chute (24 à 30 s).** Une épargne retraite pour chaque jeune, oui. Sans retirer l'aide au loyer de ses parents.
+- **À l'écran.** « 3 milliards pris aux aides au logement » ; en bas : Sénat, rapport sur le PLF 2025.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une quittance de loyer et un relevé d'épargne posés côte à côte.
+
+**Position d'Édouard.** Le 29 septembre 2026, Édouard Philippe a dit vouloir « construire un système différent, mixte, qui associera répartition et capitalisation », avec une épargne en « complément », et propose « que l'État fasse un premier versement sur le plan de chaque jeune travailleur dès son premier emploi » ([LCP, 29 septembre 2026](https://lcp.fr/actualites/retraites-edouard-philippe-veut-porter-l-age-de-depart-a-65-ans-et-la-duree-de)). À vérifier : le financement de ce versement n'est pas détaillé dans cette déclaration.
+
+**Sources.** [LCP, « Réforme des retraites : c'est quoi la capitalisation obligatoire que Marine Le Pen veut mettre en place ? », 17 novembre 2026](https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut) ; [Euronews, « Dose de capitalisation, départ de 60 à 62 ans... Marine Le Pen dévoile sa réforme des retraites », 17 novembre 2026](https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite) ; [Fonds de réserve pour les retraites, rapport annuel 2025, juillet 2026, p. 4 à 6](https://www.fondsdereserve.fr/wp-content/uploads/2026/07/FRR-Rapport-Annuel-2025-PAGE.pdf) ; [Sénat, rapport spécial « Cohésion des territoires : Logement et ville », projet de loi de finances pour 2025](https://www.senat.fr/rap/l24-144-36-1/l24-144-36-1_mono.html) ; [LCP, 29 septembre 2026](https://lcp.fr/actualites/retraites-edouard-philippe-veut-porter-l-age-de-depart-a-65-ans-et-la-duree-de)
+
 ### LFI : 5 Md€ de plus attendus des taxes sur les transactions financières, soit tripler une taxe qui rapporte 2,5 Md€
 
 *LFI · Impôts · 30 novembre 2026 · [Contre-budget de LFI « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026, p. 14](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf)*
