@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### RN : l'octroi de mer réduit aux produits concurrents, avec 1,8 Md€ de compensation, plus que tout ce que la taxe rapportait en 2022
+
+*RN · Impôts · 2 décembre 2026 · [Présentation du programme du RN pour les outre-mer, 27 novembre 2026, rapportée par Outre-mer La 1ère](https://la1ere.franceinfo.fr/je-veux-unir-a-nouveau-la-france-continentale-et-celle-du-grand-large-dans-un-meme-destin-republicain-marine-le-pen-presente-son-programme-pour-les-outre-mer-1762217.html)*
+
+**Ce qu'ils proposent.** Le 27 novembre 2026, le RN a présenté son programme pour les outre-mer. Selon Outre-mer La 1ère, l'octroi de mer « ne concernerait plus que les produits concurrents de la production locale ». Les collectivités seraient compensées « à l'euro près », « pour un montant estimé à 1,8 milliard d'euros », et « une partie de la TVA serait également redistribuée aux collectivités ». La 1ère note qu'« aucune estimation de la baisse des prix attendue n'a été donnée ».
+
+**Ce que disent les chiffres.** L'octroi de mer a rapporté 1 644 millions d'euros en 2022, son record (Cour des comptes, mars 2024, p. 11). La compensation annoncée, 1,8 milliard, dépasse donc de 156 millions tout ce que la taxe rapportait en 2022. Cette recette pèse 32 % des produits de gestion des communes des départements et régions d'outre-mer (p. 12). La TVA est une recette de l'État : en reverser une partie aux collectivités, c'est autant de moins pour le budget de l'État. La 1ère ne rapporte pas comment ce manque serait comblé. Sur les prix, une étude de la Ferdi de 2020, citée par la Cour, estime qu'une suppression totale de l'octroi de mer ferait baisser les prix de 4,6 % en Martinique à 9 % en Guyane, si les commerces répercutent la baisse (p. 98 et 99). La réforme du RN garde la taxe sur une partie des produits : la baisse serait donc au plus de cet ordre. En 2019, l'Autorité de la concurrence relevait des prix alimentaires de 28 % à 38 % plus chers qu'en métropole (p. 99). La taxe n'explique qu'une partie de cet écart.
+
+**Riposte 1 : le chiffre.** *Le RN promet 1,8 milliard de compensation, plus que tout l'octroi de mer de 2022.*
+- **Accroche (0 à 3 s).** 1,8 milliard d'euros. C'est le prix de la promesse du RN aux outre-mer.
+- **Corps (3 à 24 s).** Le RN veut réduire l'octroi de mer, une taxe sur les produits importés. Les communes seraient compensées à l'euro près, pour 1,8 milliard. En 2022, la taxe entière rapportait 1,6 milliard.
+- **Chute (24 à 30 s).** Baisser les prix outre-mer, oui. La question à poser : qui paie le 1,8 milliard ?
+- **À l'écran.** « 1,8 milliard pour compenser » ; en bas : RN, 27 novembre 2026, via La 1ère ; Cour des comptes, 2024.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; un ticket de caisse d'un supermarché d'outre-mer à la main.
+
+**Riposte 2 : l'exemple.** *Même en supprimant toute la taxe, une étude citée par la Cour des comptes prévoit 4,6 % à 9 % de baisse des prix.*
+- **Accroche (0 à 3 s).** Supprimer l'octroi de mer, combien ça fait baisser vos courses ?
+- **Corps (3 à 24 s).** Une étude citée par la Cour des comptes a fait le calcul. Sans aucun octroi de mer, les prix baisseraient de 4,6 % à 9 %. Et seulement si les commerces répercutent la baisse.
+- **Chute (24 à 30 s).** La taxe compte, mais elle n'explique pas tout. Il faut aussi regarder les marges et la concurrence.
+- **À l'écran.** « Moins 4,6 % à 9 %, au mieux » ; en bas : Cour des comptes, mars 2024, p. 99.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; un panier de courses, une étiquette de prix barrée.
+
+**Riposte 3 : la meilleure alternative.** *Rendre la taxe visible et la moderniser territoire par territoire, sans promesse d'argent public non financée.*
+- **Accroche (0 à 3 s).** Aujourd'hui, personne ne sait combien de taxe il paie sur ses courses.
+- **Corps (3 à 24 s).** L'octroi de mer n'apparaît pas sur le ticket de caisse. Il finance pourtant un tiers des recettes de gestion des communes. On peut le rendre visible et le moderniser, sans les priver d'argent.
+- **Chute (24 à 30 s).** D'abord la transparence sur les prix. Ensuite, une réforme financée.
+- **À l'écran.** « Une taxe que personne ne voit » ; en bas : Cour des comptes, mars 2024, p. 12.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; un ticket de caisse déplié devant la caméra.
+
+**Position d'Édouard.** Le 25 août 2026, à La Réunion, Édouard Philippe a dit : « Il faut se poser la question d'une transformation pour plus de transparence. Le problème, c'est qu'on ne connaît pas le coût des taxes sur les produits achetés. Nous devrions, à La Réunion seulement, imaginer un instrument fiscal pour remplacer l'octroi de mer. » Il a ajouté : « C'est facile de promettre de l'argent public en campagne. L'argent public, il est aujourd'hui rare. » ([Outremers 360, 25 août 2026](https://outremers360.com/bassin-indien-appli/edouard-philippe-a-la-reunion-mon-objectif-cest-de-rassembler-la-droite-et-le-centre)). À vérifier : le financement de cet instrument n'est pas détaillé dans cette déclaration.
+
+**Sources.** [Outre-mer La 1ère, « Marine Le Pen présente son programme pour les Outre-mer », 27 novembre 2026](https://la1ere.franceinfo.fr/je-veux-unir-a-nouveau-la-france-continentale-et-celle-du-grand-large-dans-un-meme-destin-republicain-marine-le-pen-presente-son-programme-pour-les-outre-mer-1762217.html) ; [Cour des comptes, « L'octroi de mer, une taxe à la croisée des chemins », mars 2024, p. 11, 12, 98 et 99](https://www.vie-publique.fr/files/rapport/pdf/293335.pdf) ; [Outremers 360, entretien avec Édouard Philippe, 25 août 2026](https://outremers360.com/bassin-indien-appli/edouard-philippe-a-la-reunion-mon-objectif-cest-de-rassembler-la-droite-et-le-centre)
+
 ### RN : une retraite par capitalisation qui promet 81 000 euros, soit un rendement de près de 6 % par an
 
 *RN · Retraites · 1er décembre 2026 · [Conférence de presse du RN du 17 novembre 2026, rapportée par LCP](https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut)*
