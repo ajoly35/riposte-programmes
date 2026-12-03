@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : un budget européen porté à 2 % du PIB en 2035, près de 60 % de plus que ce que propose la Commission
+
+*LFI · Europe · 3 décembre 2026 · [Projet de protocole d'accord LFI et Les Écologistes, partie 9, publié dans la nuit du 30 novembre au 1er décembre 2026](https://melenchon2027.fr/programme/les-accords-de-coalition/)*
+
+**Ce qu'ils proposent.** Dans l'accord de coalition avec Les Écologistes, publié dans la nuit du 30 novembre au 1er décembre 2026, LFI écrit : « L'année 2027 étant clé pour le prochain budget pluriannuel de l'Union européenne et de la Politique Agricole Commune (PAC), notre gouvernement fera aussi des propositions pour augmenter ses ressources propres et atteindre un budget européen de 2 % du PIB en 2035. » Le texte ne dit ni quelles ressources, ni ce que la France paierait.
+
+**Ce que disent les chiffres.** Le 16 juillet 2025, la Commission européenne a proposé pour 2028 à 2034 un budget de 1 985 milliards d'euros courants (Sénat, note sur le projet de loi de finances pour 2027, p. 29). Cela représente 1,26 % du revenu national brut de l'Union, dont 0,11 point pour rembourser l'emprunt de relance. Le budget actuel, 2021 à 2027, est à 1,13 % (p. 30). LFI parle de PIB ; les plafonds européens se comptent en revenu national brut, une mesure voisine. 2 %, c'est près de 60 % de plus que la proposition de la Commission, et 77 % de plus que le budget actuel (calcul de cette veille). Pour la France, la proposition de la Commission fait déjà passer la contribution moyenne de 26 à 36 milliards d'euros par an, et à 42 milliards si les nouvelles ressources propres ne sont pas adoptées (estimations de la direction du budget citées par le Sénat, p. 31 et 32). À règles de financement inchangées, un budget à 2 % porterait la part française vers 57 milliards par an : c'est une estimation proportionnelle de cette veille, LFI n'en donne aucune. Ces nouvelles ressources propres sont promises depuis 2020 pour rembourser le plan de relance de 750 milliards. « À l'automne 2026, aucun accord n'est en vue » (p. 35). Tout rendement plus faible que prévu doit être compensé par une hausse des contributions nationales (p. 31). Pour 2027, le projet de loi de finances prévoit déjà 30,9 milliards d'euros versés à l'Union, 8,7 % de plus qu'en 2026 (p. 21). En 2025, elle a versé 9,5 milliards de plus qu'elle n'a reçu : elle est le deuxième contributeur net, derrière l'Allemagne (p. 12).
+
+**Riposte 1 : le chiffre.** *Avec le budget proposé par la Commission, la France paierait déjà 36 milliards par an ; LFI veut un budget encore 60 % plus gros.*
+- **Accroche (0 à 3 s).** 26 milliards par an. C'est ce que la France verse en moyenne à l'Europe.
+- **Corps (3 à 24 s).** La Commission propose un budget européen plus gros pour 2028. Selon le Sénat, la facture française monterait à 36 milliards par an. LFI veut aller encore plus loin, avec un budget près de 60 % plus gros.
+- **Chute (24 à 30 s).** Une Europe plus forte, oui. La question à poser : avec quel argent, et pour quoi faire ?
+- **À l'écran.** « 26 puis 36 milliards par an » ; en bas : Sénat, note PLF 2027, p. 31 et 32.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; un drapeau européen en arrière-plan, une facture à la main.
+
+**Riposte 2 : l'exemple.** *Les nouveaux impôts européens sont promis depuis 2020, et aucun accord n'est en vue fin 2026.*
+- **Accroche (0 à 3 s).** Des recettes européennes pour payer ? On nous les promet depuis 2020.
+- **Corps (3 à 24 s).** En 2020, l'Europe a emprunté 750 milliards pour la relance. Les pays ont promis de nouvelles recettes pour rembourser. Fin 2026, selon le Sénat, aucun accord n'est en vue.
+- **Chute (24 à 30 s).** Sans ces recettes, ce sont nos contributions qui montent. Avant d'agrandir le budget, il faut savoir qui paie.
+- **À l'écran.** « Promis en 2020, toujours rien » ; en bas : Sénat, note PLF 2027, p. 35.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; un calendrier ouvert sur 2020, une page cochée « promis ».
+
+**Riposte 3 : la meilleure alternative.** *Dire d'abord quelles dépenses européennes, payées par quelles recettes, avant de fixer la taille du budget ; la proposition d'Édouard Philippe est à vérifier avec le programme.*
+- **Accroche (0 à 3 s).** La France est déjà le deuxième payeur net de l'Europe.
+- **Corps (3 à 24 s).** En 2025, elle a versé 9,5 milliards de plus qu'elle n'a reçu. Un budget plus gros creuse cet écart, sauf si de nouvelles recettes européennes arrivent. LFI annonce des « propositions », sans dire lesquelles.
+- **Chute (24 à 30 s).** Chaque euro européen doit dire à quoi il sert et qui le paie. Notre proposition : à vérifier avec le programme.
+- **À l'écran.** « 9,5 milliards de plus versés que reçus » ; en bas : Sénat, note PLF 2027, p. 12.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une balance de cuisine, deux piles de pièces de hauteur inégale.
+
+**Position d'Édouard.** À vérifier : aucune déclaration publique d'Édouard Philippe sur la taille du budget européen ou sur les ressources propres trouvée pendant cette veille ; l'alternative de la riposte 3 est à valider avec le programme avant tournage.
+
+**Sources.** [LFI et Les Écologistes, projet de protocole d'accord, partie 9, 1er décembre 2026](https://melenchon2027.fr/programme/les-accords-de-coalition/) ; [LCP, « Présidentielle, législatives, Ukraine, 6e République : ce que contient l'accord entre les insoumis et les écologistes », 1er décembre 2026](https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les) ; [Sénat, commission des finances, note de présentation « Participation de la France au budget de l'Union européenne », PLF 2027, 3 novembre 2026, p. 12, 21, 29 à 32 et 35](https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/NP/NP_Affaires_europeennes_PLF_2027.pdf) ; [Commission européenne, proposition de budget 2028-2034, 16 juillet 2025](https://commission.europa.eu/news-and-media/news/eu-budget-2028-2034-stronger-europe-2025-07-16_en)
+
 ### RN : l'octroi de mer réduit aux produits concurrents, avec 1,8 Md€ de compensation, plus que tout ce que la taxe rapportait en 2022
 
 *RN · Impôts · 2 décembre 2026 · [Présentation du programme du RN pour les outre-mer, 27 novembre 2026, rapportée par Outre-mer La 1ère](https://la1ere.franceinfo.fr/je-veux-unir-a-nouveau-la-france-continentale-et-celle-du-grand-large-dans-un-meme-destin-republicain-marine-le-pen-presente-son-programme-pour-les-outre-mer-1762217.html)*
