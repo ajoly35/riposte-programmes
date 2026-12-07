@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : la fin du quotient conjugal, 10,8 Md€ d'impôt en plus pour les couples, sans chiffre ni calendrier écrits
+
+*LFI · Impôts · 7 décembre 2026 · [L'Avenir en commun, édition 2027, partie 2, chapitre 2, « Faire la révolution fiscale », paru le 6 novembre 2026](https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2)*
+
+**Ce qu'ils proposent.** Dans L'Avenir en commun, paru le 6 novembre 2026, LFI écrit : « Mettre fin au quotient conjugal, système patriarcal favorisant les inégalités salariales entre les femmes et les hommes. » La mesure suivante ajoute : « Créer un crédit d'impôt par enfant pour toutes les familles. » Le texte ne donne ni montant, ni date, ni règle de remplacement. Le contre-budget de LFI du 14 octobre 2026 ne mentionne pas la mesure.
+
+**Ce que disent les chiffres.** Le quotient conjugal donne deux parts fiscales aux couples mariés ou pacsés : leurs revenus sont mis en commun avant d'appliquer le barème. Selon l'Insee, il a réduit l'impôt sur le revenu de 10,8 milliards d'euros en 2018, par rapport à un impôt calculé pour chacun séparément, en France métropolitaine (Insee Analyses n° 53, juin 2020, p. 2). Sans lui, 6,8 millions de ménages paieraient plus, de 1 730 euros par an en moyenne (p. 2). 1,7 million de ménages non imposables le deviendraient (p. 2). À l'inverse, 2,4 millions de ménages paieraient moins, de 430 euros par an en moyenne : la décote leur est plus favorable seul qu'en couple (p. 2 et 3). L'Insee confirme une partie du constat de LFI : à revenu égal, le gain est plus grand quand l'écart de revenus dans le couple est grand. Il augmente aussi avec le niveau de vie, « en particulier sous l'effet du quotient conjugal » (p. 1 et 3). Contrairement à celui du quotient familial, ce gain n'est pas plafonné par la loi (p. 3). Ces chiffres datent de 2018 ; LFI n'en publie aucun pour 2027.
+
+**Riposte 1 : le chiffre.** *Sans quotient conjugal, 6,8 millions de ménages paieraient en moyenne 1 730 euros de plus par an.*
+- **Accroche (0 à 3 s).** 1 730 euros d'impôt en plus par an. Pour 6,8 millions de ménages.
+- **Corps (3 à 24 s).** LFI veut supprimer le quotient conjugal. C'est la règle qui calcule ensemble l'impôt des couples mariés ou pacsés. Selon l'Insee, sans elle, 6,8 millions de ménages paieraient plus, 1 730 euros par an en moyenne.
+- **Chute (24 à 30 s).** Réduire les inégalités dans les couples, oui. La question à poser : qui paie, combien, et à partir de quand ?
+- **À l'écran.** « 1 730 euros de plus par an » ; en bas : Insee Analyses n° 53, juin 2020, p. 2.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; un avis d'impôt de couple posé sur une table de cuisine.
+
+**Riposte 2 : l'exemple.** *1,7 million de ménages qui ne paient pas l'impôt sur le revenu deviendraient imposables.*
+- **Accroche (0 à 3 s).** Vous ne payez pas d'impôt sur le revenu ? Ça pourrait changer.
+- **Corps (3 à 24 s).** Quand l'un gagne bien et l'autre peu, le couple paie moins grâce au quotient conjugal. L'Insee a calculé l'effet de sa suppression. 1,7 million de ménages aujourd'hui non imposables le deviendraient.
+- **Chute (24 à 30 s).** Viser les plus aisés, d'accord. Alors il faut dire où passe la limite, avant l'élection.
+- **À l'écran.** « 1,7 million de nouveaux imposables » ; en bas : Insee Analyses n° 53, juin 2020, p. 2.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; deux fiches de paie de montants différents posées côte à côte.
+
+**Riposte 3 : la meilleure alternative.** *Le gain du quotient conjugal n'a pas de plafond, contrairement à celui du quotient familial ; la proposition d'Édouard Philippe est à vérifier avec le programme.*
+- **Accroche (0 à 3 s).** Le quotient familial a un plafond. Le quotient conjugal, non.
+- **Corps (3 à 24 s).** Pour les enfants, l'avantage fiscal est limité par la loi. Pour les couples, l'Insee note qu'il n'y a aucun plafond. LFI ne propose pas de le limiter : elle veut le supprimer pour tous.
+- **Chute (24 à 30 s).** Entre tout garder et tout supprimer, il y a un débat à ouvrir. Notre proposition : à vérifier avec le programme.
+- **À l'écran.** « Couples : aucun plafond » ; en bas : Insee Analyses n° 53, juin 2020, p. 3.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une règle graduée, deux piles de pièces de hauteur inégale.
+
+**Position d'Édouard.** À vérifier : aucune déclaration publique d'Édouard Philippe sur le quotient conjugal ou l'imposition des couples trouvée pendant cette veille ; l'alternative de la riposte 3 est à valider avec le programme avant tournage.
+
+**Sources.** [LFI, L'Avenir en commun, édition 2027, partie 2, chapitre 2, « Faire la révolution fiscale », 6 novembre 2026](https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2) ; [LFI, « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf) ; [Insee, Mathias André, « Les dispositifs conjugaux et familiaux réduisent l'impôt sur le revenu de 29,7 milliards d'euros », Insee Analyses n° 53, juin 2020, p. 1 à 3](https://www.insee.fr/fr/statistiques/fichier/4504961/IA53.pdf)
+
 ### LFI : un budget européen porté à 2 % du PIB en 2035, près de 60 % de plus que ce que propose la Commission
 
 *LFI · Europe · 3 décembre 2026 · [Projet de protocole d'accord LFI et Les Écologistes, partie 9, publié dans la nuit du 30 novembre au 1er décembre 2026](https://melenchon2027.fr/programme/les-accords-de-coalition/)*
