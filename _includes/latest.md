@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : l'AAH portée au niveau du Smic, 44 % de hausse d'un coup et au moins 7,7 Md€ par an, sans coût écrit
+
+*LFI · Dépenses sociales · 8 décembre 2026 · [Plan « Comment nous allons lever les obstacles à l'accès aux droits et en finir avec le validisme », p. 14, mis en ligne le 2 décembre 2026](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-HANDICAP_ST.pdf)*
+
+**Ce qu'ils proposent.** Dans son plan handicap, mis en ligne le 2 décembre 2026, LFI écrit parmi ses mesures d'urgence : « Revaloriser l'AAH et les pensions d'invalidité au niveau du SMIC » (p. 14). Le plan « Abolir la pauvreté » précise : « Porter l'Allocation aux adultes handicapés au niveau du SMIC revalorisé », à côté du Smic à 1 700 euros net (p. 16). Aucun des deux plans ne donne de coût ni de calendrier. Nous n'avons trouvé aucune ligne sur l'AAH dans le contre-budget de LFI du 14 octobre 2026.
+
+**Ce que disent les chiffres.** L'AAH à taux plein est de 1 041,59 euros par mois pour une personne seule depuis le 1er avril 2026 (projet annuel de performances 2027, p. 80). Le Smic net est de 1 501,94 euros par mois (service-public.gouv.fr, vérifié le 1er décembre 2026). Aligner l'AAH sur le Smic actuel, c'est 460 euros de plus par mois, soit une hausse de 44 %. Avec le Smic à 1 700 euros voulu par LFI, l'écart passe à 658 euros, soit 63 %. Fin 2024, 1,40 million de personnes touchaient l'AAH (Drees, 4 décembre 2025). L'AAH étant une allocation différentielle, chacune recevrait l'écart en entier. Notre calcul : 1,40 million fois 460 euros fois 12 mois, soit au moins 7,7 milliards d'euros par an ; 11 milliards avec le Smic à 1 700 euros. C'est un minimum : il ne compte ni les pensions d'invalidité, ni les nouveaux bénéficiaires. Car relever le montant maximal relève aussi le plafond de ressources, et fait entrer de nouvelles personnes dans la prestation (projet annuel de performances 2027, p. 80). Pour comparer, l'État prévoit 15,6 milliards d'euros pour toute l'AAH en 2027 (Sénat, rapport sur le projet de loi de finances pour 2027).
+
+**Riposte 1 : le chiffre.** *Aligner l'AAH sur le Smic coûte au moins 7,7 milliards d'euros par an, et LFI n'écrit aucun coût.*
+- **Accroche (0 à 3 s).** 7,7 milliards par an. C'est le minimum, et ce n'est écrit nulle part.
+- **Corps (3 à 24 s).** LFI veut porter l'AAH au niveau du Smic. Pour 1,40 million de personnes, c'est 460 euros de plus par mois. Au total, au moins 7,7 milliards par an, sans compter les pensions d'invalidité.
+- **Chute (24 à 30 s).** Mieux vivre avec un handicap, c'est un vrai sujet. Alors il faut dire combien, et qui paie.
+- **À l'écran.** « Au moins 7,7 milliards par an » ; en bas : LFI, plan handicap p. 14 ; Drees ; service-public.gouv.fr.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une calculatrice posée sur un formulaire de demande d'AAH.
+
+**Riposte 2 : l'exemple.** *En 2017, une hausse de 11 % de l'AAH a été étalée sur deux ans et chiffrée à 2 milliards sur le quinquennat.*
+- **Accroche (0 à 3 s).** 11 % en deux ans, ou 44 % d'un coup ?
+- **Corps (3 à 24 s).** En 2017, le gouvernement d'Édouard Philippe a annoncé l'AAH à 900 euros. La hausse était de 11 %, en deux étapes, chiffrée à 2 milliards sur cinq ans. LFI propose quatre fois plus, en mesure d'urgence, sans étapes ni chiffre.
+- **Chute (24 à 30 s).** Une hausse durable se prépare et se finance. La question à poser à LFI : avec quel argent, dès quand ?
+- **À l'écran.** « 2017 : +11 %. LFI : +44 % » ; en bas : Public Sénat, 20 septembre 2017 ; LFI, plan handicap p. 14.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; deux marches d'escalier, puis une seule marche très haute dessinée sur une feuille.
+
+**Riposte 3 : la meilleure alternative.** *Une hausse par étapes, avec son coût écrit à l'avance ; la proposition d'Édouard Philippe pour 2027 est à vérifier avec le programme.*
+- **Accroche (0 à 3 s).** Une promesse sociale sans prix, ce n'est pas une promesse.
+- **Corps (3 à 24 s).** Le budget de l'État dit que relever l'AAH fait aussi entrer de nouveaux bénéficiaires. Le coût réel dépasse donc le calcul simple. Une hausse sérieuse se fait par étapes, avec un montant et une date pour chacune.
+- **Chute (24 à 30 s).** Notre méthode : chaque hausse annoncée avec son coût. Notre proposition : à vérifier avec le programme.
+- **À l'écran.** « Une hausse, un coût, une date » ; en bas : projet annuel de performances 2027, p. 80.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; un calendrier mural avec trois dates entourées.
+
+**Position d'Édouard.** Le 20 septembre 2017, comme Premier ministre, Édouard Philippe a annoncé une hausse de l'AAH à 860 euros au 1er novembre 2018 puis 900 euros au 1er novembre 2019, étalée pour « tenir compte des contraintes budgétaires », soit selon lui « un effort supplémentaire de deux milliards d'euros sur le quinquennat » ([Public Sénat, 20 septembre 2017](https://www.publicsenat.fr/actualites/politique/le-gouvernement-promet-d-ameliorer-le-quotidien-des-personnes-handicapees-77606)). À vérifier : aucune déclaration publique d'Édouard Philippe sur le montant de l'AAH pour 2027 trouvée pendant cette veille ; l'alternative de la riposte 3 est à valider avec le programme avant tournage.
+
+**Sources.** [LFI, plan « Comment nous allons lever les obstacles à l'accès aux droits et en finir avec le validisme », 2 décembre 2026, p. 14](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-HANDICAP_ST.pdf) ; [LFI, plan « Abolir la pauvreté », novembre 2026, p. 16](https://melenchon2027.fr/wp-content/uploads/2026/11/PLAN-ABOLIR-LA-PAUVRETE.pdf) ; [LFI, « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf) ; [Projet annuel de performances 2027, mission « Solidarité, insertion et égalité des chances », p. 80](https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1128278/file/PAP%202027%20-%20Solidarit%C3%A9%20insertion%20et%20%C3%A9galit%C3%A9%20des%20chances.pdf) ; [Sénat, rapport sur le projet de loi de finances pour 2027, « Solidarité, insertion et égalité des chances »](https://www.senat.fr/rap/l26-156-330/l26-156-3300.html) ; [Drees, « Le nombre d'allocataires de minima sociaux augmente en 2024 », 4 décembre 2025](https://drees.solidarites-sante.gouv.fr/communique-de-presse/communique-de-presse/251204-nombre-allocataires-minima-sociaux) ; [Service-public.gouv.fr, Smic, vérifié le 1er décembre 2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300) ; [Public Sénat, 20 septembre 2017](https://www.publicsenat.fr/actualites/politique/le-gouvernement-promet-d-ameliorer-le-quotidien-des-personnes-handicapees-77606)
+
 ### LFI : la fin du quotient conjugal, 10,8 Md€ d'impôt en plus pour les couples, sans chiffre ni calendrier écrits
 
 *LFI · Impôts · 7 décembre 2026 · [L'Avenir en commun, édition 2027, partie 2, chapitre 2, « Faire la révolution fiscale », paru le 6 novembre 2026](https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2)*
