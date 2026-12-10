@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : 7,28 Md€ par an pour restaurer la nature, dont près de 80 % payés hors budget de l'État, sans partage écrit
+
+*LFI · Budget · 10 décembre 2026 · [Plan d'investissement productif « Restauration de la nature », p. 20, mis en ligne le 8 décembre 2026](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-INVESTISSEMENT-NATURE-version-web.pdf)*
+
+**Ce qu'ils proposent.** Dans son plan « Restauration de la nature », mis en ligne le 8 décembre 2026, LFI écrit : « Au total, le plan mobilise 7,28 milliards d'euros par an dont 1,5 milliard d'euros pour l'État » (p. 20). Le reste doit venir du « pôle public bancaire, du fonds de dépollution et autres acteurs ». Ce fonds national de dépollution sera « abondé par les pollueurs historiques et actuels et non par les usager·es » (p. 11).
+
+**Ce que disent les chiffres.** Le tableau du plan donne 1 500 millions d'euros par an pour l'État et 5 780 millions pour les autres financeurs, soit 79 % du total (p. 20). Ces 5,78 milliards ne sont pas répartis entre banque publique, fonds de dépollution et « autres acteurs ». Le plan ne donne ni le taux ni l'assiette de la contribution des pollueurs. Le seul axe « dépolluer l'eau et les sols » compte 2,7 milliards par an hors État (p. 20). Pour comparer : la redevance sur les rejets de PFAS « ne devrait rapporter qu'environ 5 millions d'euros par an », écrit LFI elle-même (p. 9). Et toutes les taxes et redevances des six agences de l'eau sont plafonnées à 2,48 milliards d'euros en 2026 (arrêté du 11 juin 2026). Les 5,78 milliards attendus hors État en font plus du double. Le gouvernement chiffre son propre plan de restauration de la nature entre 4,6 et 5,2 milliards par an. Il identifie 3,1 milliards de financements, et il lui manque 1,5 à 2,1 milliards par an (projet de plan national, octobre 2026, p. 31). Les 1,5 milliard de l'État prévus par LFI correspondent au bas de cette fourchette, pour un plan plus large.
+
+**Riposte 1 : le chiffre.** *Sur 7,28 milliards par an, l'État n'en paie que 1,5 : les 5,78 autres n'ont pas de payeur écrit.*
+- **Accroche (0 à 3 s).** 7,28 milliards par an pour la nature. Qui paie ?
+- **Corps (3 à 24 s).** LFI promet 7,28 milliards par an pour restaurer la nature. L'État n'en met que 1,5. Près de 80 % doivent venir d'une banque publique, d'un fonds des pollueurs et « d'autres acteurs », sans partage écrit.
+- **Chute (24 à 30 s).** Restaurer la nature, c'est utile. La question à poser : combien chaque payeur verse, et dès quand ?
+- **À l'écran.** « 80 % sans payeur écrit » ; en bas : LFI, plan Restauration de la nature, p. 20.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; au bord d'une rivière, une facture tenue à la main.
+
+**Riposte 2 : l'exemple.** *La part hors État fait plus du double de tout ce que rapportent les agences de l'eau.*
+- **Accroche (0 à 3 s).** Faire payer les pollueurs, oui. Mais combien, exactement ?
+- **Corps (3 à 24 s).** Aujourd'hui, la redevance sur les PFAS rapporte environ 5 millions par an, selon LFI elle-même. Toutes les redevances des agences de l'eau sont plafonnées à 2,48 milliards. LFI attend 5,78 milliards par an hors budget de l'État.
+- **Chute (24 à 30 s).** Le principe pollueur-payeur se défend. Il faut écrire le taux, l'assiette et qui paie.
+- **À l'écran.** « 5,78 milliards, contre 2,48 » ; en bas : LFI, p. 9 et 20 ; arrêté du 11 juin 2026.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; deux piles de pièces de hauteurs très différentes posées sur une table.
+
+**Riposte 3 : la meilleure alternative.** *Un plan nature financé ligne par ligne, avec un payeur et un montant pour chaque euro ; le détail est à vérifier avec le programme.*
+- **Accroche (0 à 3 s).** Le gouvernement chiffre son propre trou jusqu'à 2,1 milliards par an.
+- **Corps (3 à 24 s).** Le plan national de restauration coûte 4,6 à 5,2 milliards par an. 3,1 milliards sont trouvés. Il manque 1,5 à 2,1 milliards, et c'est cela qu'il faut financer d'abord.
+- **Chute (24 à 30 s).** Combler ce trou avec des payeurs écrits, avant de promettre plus. Notre proposition : à vérifier avec le programme.
+- **À l'écran.** « Il manque 1,5 à 2,1 milliards » ; en bas : projet de plan national, octobre 2026, p. 31.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une haie ou une zone humide en arrière-plan.
+
+**Position d'Édouard.** À vérifier : aucune position publique d'Édouard Philippe sur le financement de la restauration de la nature ou sur un fonds de dépollution trouvée pendant cette veille. L'alternative de la riposte 3 est à valider avec le programme avant tournage.
+
+**Sources.** [LFI, plan d'investissement productif « Restauration de la nature », édition 2027, p. 6, 9, 11 et 20, mis en ligne le 8 décembre 2026](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-INVESTISSEMENT-NATURE-version-web.pdf) ; [Ministère de la Transition écologique, projet de plan national « Agir pour restaurer la nature », octobre 2026, p. 31](https://www.banquedesterritoires.fr/sites/default/files/2026-10/Synth%C3%A8se%20plan.pdf) ; [Arrêté du 11 juin 2026 relatif au plafond annuel des taxes et redevances perçues par chaque agence de l'eau pour 2026, JO n° 146 du 24 juin 2026](https://aida.ineris.fr/node/46039)
+
 ### RN : la majoration de 10 % retirée aux pères de trois enfants, 5 Md€ d'économies attendues et 2 points de plus pour les mères
 
 *RN · Retraites · 9 décembre 2026 · [Conférence de presse du RN du 17 novembre 2026, rapportée par l'AFP (MoneyVox, 20 novembre 2026)](https://www.moneyvox.fr/retraite/actualites/111346/retraites-la-reforme-du-rn-un-net-durcissement-pour-les-carrieres-hachees)*
