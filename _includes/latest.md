@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### RN : une règle d'or contre « un budget aggravant la dette », quand son propre plan ajoute 538 Md€ de dette d'ici 2032
+
+*RN · Dette · 11 décembre 2026 · [Dossier de presse du RN « Trajectoire financière du quinquennat de Marine Le Pen », 6 octobre 2026, diapositives 9 et 10](https://rassemblementnational.fr/communiques/marine-le-pen-presente-la-trajectoire-financiere-de-son-quinquennat)*
+
+**Ce qu'ils proposent.** Le 7 décembre 2026, sur France 2, Jordan Bardella a défendu « une règle d'or constitutionnelle » qui « interdirait au Parlement d'adopter un budget aggravant la dette » (PolitiqueMatin, 7 décembre 2026). Le 5 novembre, il reprenait le principe posé par Marine Le Pen : « qu'aucun budget ne pourra être voté s'il augmente le niveau d'endettement du pays » (franceinfo, 5 novembre 2026). Le dossier de presse du RN du 6 octobre 2026 écrit la règle autrement : « déficit obligatoirement inférieur au seuil stabilisant de la dette, et au moins 0,5 point en dessous tant que la dette dépasse 60 % du PIB ». Il vise un déficit « sous les 5,0 % dès 2027 avec un retour prévu sous la barre des 3,0 % en 2032 au plus tard » (diapositive 9).
+
+**Ce que disent les chiffres.** Le propre graphique du RN montre une dette qui monte chaque année en euros : 3 620 Md€ en 2026, 3 736 Md€ en 2027, 4 158 Md€ en 2032 (diapositive 10). Cela fait 538 Md€ de dette en plus entre 2026 et 2032. Rapportée au PIB, la dette passe de 117,9 % en 2026 à 119,3 % en 2027, puis redescend à 112,1 % en 2032 (diapositive 10). Le premier budget du RN ferait donc monter la dette, en euros comme en part du PIB. Il ne respecterait ni la règle annoncée à la télévision, ni celle écrite dans le dossier. La raison est simple : tant qu'il y a un déficit, la dette monte en euros. En 2025, le déficit a été de 152,5 Md€, soit 5,1 points de PIB, et la dette a augmenté de 154,4 Md€ (Cour des comptes, juin 2026, p. 46). Pour seulement stabiliser la dette par rapport au PIB, il aurait fallu un déficit de 62,9 Md€, soit 2,1 points (p. 46). Pour 2026, la Cour écrit que « seul un équilibre primaire », c'est-à-dire un budget équilibré hors intérêts, permettrait de stabiliser ce ratio (p. 81). Un déficit « sous les 5,0 % » en 2027 reste loin de ce seuil.
+
+**Riposte 1 : le chiffre.** *Le plan du RN ajoute 538 milliards de dette en six ans, alors que sa règle interdit tout budget qui l'aggrave.*
+- **Accroche (0 à 3 s).** 538 milliards de dette en plus. C'est le plan du RN.
+- **Corps (3 à 24 s).** Jordan Bardella veut interdire tout budget qui aggrave la dette. Mais dans le propre graphique du RN, la dette monte chaque année jusqu'en 2032. Au total : 538 milliards de plus.
+- **Chute (24 à 30 s).** Une règle d'or, pourquoi pas. La question à poser : laquelle, celle de la télévision ou celle du dossier ?
+- **À l'écran.** « +538 milliards de dette » ; en bas : RN, dossier de presse du 6 octobre 2026, diapositive 10.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une pile de dossiers qui monte, posée sur un bureau.
+
+**Riposte 2 : l'exemple.** *En 2025, 152,5 milliards de déficit ont fait 154,4 milliards de dette en plus : un déficit, c'est de la dette, presque euro pour euro.*
+- **Accroche (0 à 3 s).** Pas de dette en plus ? Alors, pas de déficit du tout.
+- **Corps (3 à 24 s).** Le déficit, c'est l'argent que l'État emprunte dans l'année. Il s'ajoute à la dette, presque euro pour euro : 152 milliards de déficit en 2025, et la dette a suivi. Le RN prévoit encore près de 5 % de déficit en 2027.
+- **Chute (24 à 30 s).** Promettre zéro dette en plus, c'est promettre zéro déficit. La question à poser : en quelle année ?
+- **À l'écran.** « Déficit = dette en plus » ; en bas : Cour des comptes, juin 2026, p. 46.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; une carafe qui déborde dans un verre déjà plein.
+
+**Riposte 3 : la meilleure alternative.** *Une règle d'or avec un objectif chiffré et des économies écrites, comme le propose Édouard Philippe : un déficit sous 2,5 % à la fin du quinquennat.*
+- **Accroche (0 à 3 s).** Une règle d'or se juge à son premier budget.
+- **Corps (3 à 24 s).** Édouard Philippe propose aussi une règle d'or, adoptée par référendum dès le début du quinquennat. Elle vient avec un objectif écrit : un déficit sous 2,5 % de la richesse nationale à la fin du quinquennat. Et des économies chiffrées, sans nouvel impôt.
+- **Chute (24 à 30 s).** La bonne règle dit la vérité : un objectif chiffré, et les économies pour l'atteindre.
+- **À l'écran.** « Déficit sous 2,5 % » ; en bas : edouardphilippe.fr, programme Finances publiques, 18 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une règle d'écolier posée sur un budget imprimé.
+
+**Position d'Édouard.** Sur son site de campagne (mise à jour du 18 novembre 2026), Édouard Philippe propose d'« inscrire dans la Constitution une « règle d'or » budgétaire adoptée par référendum dès le début du quinquennat ». Il veut « ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d'économies », et « ne créer aucun nouvel impôt pendant cinq ans » ([programme Finances publiques](https://www.edouardphilippe.fr/programme/comptes-publics)). À vérifier : le calendrier année par année de son déficit n'a pas été trouvé pendant cette veille.
+
+**Sources.** [RN, dossier de presse « Pour la Renaissance de la France : l'urgence de réparer les finances publiques », 6 octobre 2026, diapositives 9 et 10](https://rassemblementnational.fr/communiques/marine-le-pen-presente-la-trajectoire-financiere-de-son-quinquennat) ; [PolitiqueMatin, Jordan Bardella sur France 2, 7 décembre 2026](https://www.politiquematin.fr/jordan-bardella-france-2-budget-2027-vote-contre-censure-7-decembre-2026) ; [franceinfo, 5 novembre 2026](https://www.franceinfo.fr/economie/budget/jordan-bardella-demande-le-vote-en-urgence-d-une-regle-d-or-dans-la-constitution-apres-le-rejet-du-budget-2027-a-l-assemblee-nationale_8269751.html) ; [Cour des comptes, La situation et les perspectives des finances publiques, juin 2026, p. 46 et 81](https://www.ccomptes.fr/sites/default/files/2026-07/20260625_RSPFP-2026.pdf) ; [Édouard Philippe, programme Finances publiques, 18 novembre 2026](https://www.edouardphilippe.fr/programme/comptes-publics)
+
 ### LFI : 7,28 Md€ par an pour restaurer la nature, dont près de 80 % payés hors budget de l'État, sans partage écrit
 
 *LFI · Budget · 10 décembre 2026 · [Plan d'investissement productif « Restauration de la nature », p. 20, mis en ligne le 8 décembre 2026](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-INVESTISSEMENT-NATURE-version-web.pdf)*
