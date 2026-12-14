@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : 2 Md€ par an pour les outre-mer, 7 % de plus que l'effort actuel de l'État, pour des hôpitaux, des écoles et l'eau partout
+
+*LFI · Budget · 14 décembre 2026 · [Plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », p. 8, mis en ligne en décembre 2026](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_ST_web.pdf)*
+
+**Ce qu'ils proposent.** Dans son plan pour les outre-mer, mis en ligne en décembre 2026 avant la tournée de Jean-Luc Mélenchon aux Antilles, LFI annonce « un plan pluriannuel d'investissement (canalisation, énergies renouvelables, agriculture, etc.) et de développement des services publics (transports, éducation, santé, logement, culture) ». Elle écrit : « Nous engagerons 2 milliards par an, soit 10 milliards sur tout le quinquennat, pour le mettre en œuvre et répondre aux besoins des territoires ultramarins » (p. 8).
+
+**Ce que disent les chiffres.** En 2027, l'effort global de l'État pour les outre-mer est prévu à 28,11 milliards d'euros de crédits de paiement, dépenses fiscales comprises (document de politique transversale Outre-mer, PLF 2027, p. 11). Les 2 milliards de LFI représentent donc 7 % de plus. C'est 53 % de plus que les 3,74 milliards de la seule mission « Outre-mer » (projet annuel de performances 2027, p. 12). Avec cette somme, le plan promet de reconstruire ou rénover les hôpitaux, de construire des établissements scolaires, de rénover les réseaux d'eau et de reprendre les accords de Guyane de 2017 (p. 12 à 14 et 29). Pour comparer : la loi de programmation de 2025 pour la refondation de Mayotte prévoit déjà « un investissement de 4 Md€ » pour ce seul territoire (projet annuel de performances 2027, p. 132). Et LFI rappelle elle-même que l'État s'était engagé en 2017 à investir 3 milliards en Guyane (p. 29). Le plan ne dit pas si ses 2 milliards s'ajoutent à ces engagements ou les incluent. Il ne donne aucun autre montant : ni pour le blocage des prix, ni pour l'extension de la prime de vie chère aux bénéficiaires des minima sociaux (p. 11 et 12).
+
+**Riposte 1 : le chiffre.** *2 milliards par an, c'est 7 % de plus que ce que l'État dépense déjà pour les outre-mer.*
+- **Accroche (0 à 3 s).** 2 milliards par an pour les outre-mer. Est-ce que ça change tout ?
+- **Corps (3 à 24 s).** L'État prévoit déjà 28 milliards pour les outre-mer en 2027. LFI ajoute 2 milliards, soit 7 % de plus. Avec ça, elle promet des hôpitaux, des écoles, des routes et l'eau partout.
+- **Chute (24 à 30 s).** Investir outre-mer, c'est nécessaire. La question à poser : quels chantiers d'abord, et dans quel ordre ?
+- **À l'écran.** « +7 % seulement » ; en bas : LFI, plan Outre-mer, p. 8 ; DPT Outre-mer 2027, p. 11.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une liste de chantiers longue, tenue à la main.
+
+**Riposte 2 : l'exemple.** *Pour Mayotte seule, la loi de 2025 prévoit déjà 4 milliards ; LFI en promet 10 pour tous les territoires.*
+- **Accroche (0 à 3 s).** Mayotte seule : 4 milliards. Tous les outre-mer : 10.
+- **Corps (3 à 24 s).** Après le cyclone Chido, la loi a prévu 4 milliards d'investissement pour Mayotte. LFI promet 10 milliards sur cinq ans pour tous les territoires. Et elle veut aussi reprendre les accords de Guyane, chiffrés à 3 milliards en 2017.
+- **Chute (24 à 30 s).** La question à poser : ces 10 milliards s'ajoutent-ils à ce qui est déjà promis ?
+- **À l'écran.** « 4 milliards pour Mayotte seule » ; en bas : PLF 2027, mission Outre-mer, p. 132.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; une carte des outre-mer posée sur une table.
+
+**Riposte 3 : la meilleure alternative.** *Tenir les promesses déjà faites et faire baisser les prix, comme le propose Édouard Philippe : octroi de mer modernisé, transports ouverts à la concurrence, eau de Mayotte financée jusqu'en 2032.*
+- **Accroche (0 à 3 s).** Outre-mer, le problème n'est pas le manque de promesses.
+- **Corps (3 à 24 s).** Édouard Philippe veut que l'État tienne d'abord ses promesses. Contre la vie chère, il veut moderniser l'octroi de mer et ouvrir les transports à la concurrence. À Mayotte, il garantit les financements de l'eau jusqu'en 2032.
+- **Chute (24 à 30 s).** Agir sur les prix, plutôt que promettre de l'argent public devenu rare.
+- **À l'écran.** « Tenir les promesses déjà faites » ; en bas : edouardphilippe.fr, programme Outre-mer, 18 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; un ticket de caisse et un robinet en arrière-plan.
+
+**Position d'Édouard.** Sur son site de campagne (mise à jour du 18 novembre 2026), Édouard Philippe veut « un État qui tienne enfin ses promesses pour les territoires ultramarins, plutôt que d'en faire de nouvelles ». Contre la vie chère, il « veut agir sur les prix plutôt que de promettre de l'argent public, devenu rare » : moderniser l'octroi de mer et « faire jouer la concurrence sur les mobilités ». Il veut aussi « garantir dans la durée, jusqu'en 2032, les financements de l'eau à Mayotte » ([programme Outre-mer](https://www.edouardphilippe.fr/programme/outre-mer)). À vérifier : aucun montant total de dépenses pour les outre-mer n'a été trouvé dans son programme pendant cette veille.
+
+**Sources.** [LFI, plan thématique Outre-mer, décembre 2026, p. 8, 11 à 14 et 29](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_ST_web.pdf) ; [Document de politique transversale Outre-mer, annexe au PLF 2027, p. 11](https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1129675/file/4-DPT%202027%20-%20Outre-Mer.pdf) ; [Projet annuel de performances 2027, mission Outre-mer, p. 12 et 132](https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1128249/file/PAP%202027%20-%20Outre-mer.pdf) ; [Édouard Philippe, programme Outre-mer, 18 novembre 2026](https://www.edouardphilippe.fr/programme/outre-mer)
+
 ### RN : une règle d'or contre « un budget aggravant la dette », quand son propre plan ajoute 538 Md€ de dette d'ici 2032
 
 *RN · Dette · 11 décembre 2026 · [Dossier de presse du RN « Trajectoire financière du quinquennat de Marine Le Pen », 6 octobre 2026, diapositives 9 et 10](https://rassemblementnational.fr/communiques/marine-le-pen-presente-la-trajectoire-financiere-de-son-quinquennat)*
