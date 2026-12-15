@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### RN : 16,2 Md€ d'impôts de production supprimés, dont 8,8 Md€ de CFE qui financent les intercommunalités, sans compensation écrite
+
+*RN · Impôts · 15 décembre 2026 · [Contre-budget 2026 du groupe RN, 23 octobre 2025, p. 4 et 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf)*
+
+**Ce qu'ils proposent.** Dans son contre-budget présenté le 23 octobre 2025, le groupe RN inscrit une « Baisse impôts de production (CFE, C3S, CVAE) » de 16,2 Md€ (p. 4). L'annexe détaille : « suppression de la CFE » pour 8,8 Md€, « suppression totale de la CVAE » pour 2,6 Md€ et « suppression de la C3S » pour 4,8 Md€ (p. 7). Le livret entreprises du RN de septembre 2024 précise : « Le premier impôt de production que nous supprimerons sera la CFE » (p. 10). Le 17 novembre 2026, sur Europe 1-CNews, Jordan Bardella a repris la suppression des impôts de production (Le JDD, 18 novembre 2026).
+
+**Ce que disent les chiffres.** La cotisation foncière des entreprises (CFE) a rapporté 8,4 Md€ en 2025, contre 8 Md€ en 2024 (DGCL, note de mai 2026, p. 4). Elle est « perçue exclusivement par le bloc communal » : les intercommunalités en reçoivent 93 %, les communes 7 % (p. 4). Elle pèse « plus de 26 % des produits de la fiscalité économique » locale (p. 4). Le contre-budget du RN ne prévoit aucune ligne pour compenser cette perte. Il retire au contraire 5 Md€ de dotation globale de fonctionnement aux régions et aux intercommunalités (p. 7). Il attend aussi 1,1 Md€ de « retour IS », c'est-à-dire d'impôt sur les sociétés en plus grâce à la baisse (p. 7). Le précédent existe : quand la CVAE a cessé d'être versée aux communes et aux départements en 2023, elle a été compensée par « une fraction de la TVA nationale » (DGCL, p. 1). En 2025, ces fractions de TVA font déjà 43,3 % du panier d'impôts directs des collectivités, TVA comprise (p. 1).
+
+**Riposte 1 : le chiffre.** *La CFE rapporte 8,4 milliards aux communes et aux intercommunalités ; le RN la supprime sans écrire qui paiera à leur place.*
+- **Accroche (0 à 3 s).** 8 milliards en moins pour votre intercommunalité. C'est dans le contre-budget du RN.
+- **Corps (3 à 24 s).** Le RN veut supprimer la CFE, un impôt payé par les entreprises. Cet argent va entièrement aux communes et aux intercommunalités. Le RN n'écrit aucune compensation. Et il baisse en plus la dotation des intercommunalités.
+- **Chute (24 à 30 s).** Baisser les impôts des entreprises, pourquoi pas. La question à poser : qui paiera à la place des communes ?
+- **À l'écran.** « 8,4 milliards sans compensation » ; en bas : RN, contre-budget 2026, p. 7 ; DGCL, mai 2026, p. 4.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; devant une mairie ou un hôtel d'agglomération.
+
+**Riposte 2 : l'exemple.** *En 2023, la CVAE retirée aux collectivités a été remplacée par de la TVA : un impôt local supprimé, c'est l'État qui paie.*
+- **Accroche (0 à 3 s).** Un impôt local supprimé, il faut toujours le remplacer.
+- **Corps (3 à 24 s).** En 2023, la CVAE a cessé d'aller aux communes et aux départements. L'État leur a donné une part de la TVA à la place. Cette TVA fait déjà 43 % de leurs impôts directs.
+- **Chute (24 à 30 s).** Si le RN compense la CFE, la facture revient à l'État. La question à poser : avec quel argent ?
+- **À l'écran.** « Impôt supprimé, l'État paie » ; en bas : DGCL, note de mai 2026, p. 1.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; un ticket de caisse avec la ligne TVA entourée.
+
+**Riposte 3 : la meilleure alternative.** *Baisser les impôts de production en supprimant autant d'aides, comme le propose Édouard Philippe : 50 milliards contre 50 milliards, sans creuser le déficit.*
+- **Accroche (0 à 3 s).** Baisser les impôts des usines, oui. Mais en payant la note.
+- **Corps (3 à 24 s).** Édouard Philippe propose 50 milliards d'impôts de production en moins. En face, il supprime autant d'aides publiques qu'il juge improductives. Le déficit ne se creuse pas, et aucun nouvel impôt n'arrive pendant le quinquennat.
+- **Chute (24 à 30 s).** Une baisse d'impôt payée par des économies écrites, plutôt que par les communes.
+- **À l'écran.** « 50 milliards contre 50 milliards » ; en bas : edouardphilippe.fr, Entreprises et industrie, 18 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; dans un atelier ou une usine, une balance à deux plateaux.
+
+**Position d'Édouard.** Sur son site de campagne (mise à jour du 18 novembre 2026), Édouard Philippe propose « un pacte fiscal massif : 50 milliards d'euros d'impôts de production en moins contre 50 milliards d'euros d'aides en moins », « sans creuser le déficit », et « aucun nouvel impôt ni aucune nouvelle norme pendant le quinquennat » ([programme Entreprises et industrie](https://www.edouardphilippe.fr/programme/entreprises)). Le 6 novembre 2025, il disait de ces impôts qu'ils sont « insensibles à la situation de l'entreprise » ([Public Sénat, 6 novembre 2025](https://www.publicsenat.fr/actualites/economie/entreprises-un-deal-a-250-milliards-deuros-sur-un-quinquennat-que-represente-la-proposition-dedouard-philippe)). À vérifier : aucune position publique sur la CFE ni sur la compensation des communes et des intercommunalités n'a été trouvée pendant cette veille.
+
+**Sources.** [Groupe RN, contre-budget 2026, 23 octobre 2025, p. 4 et 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf) ; [RN, livret « La France entreprend », septembre 2024, p. 10](https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf) ; [DGCL, Analyse de l'évolution des produits 2025 de la fiscalité directe locale, mai 2026, p. 1 et 4](https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/Taux%20de%20fiscalit%C3%A9%20directe%20locale%20vot%C3%A9s%20par%20les%20collectivit%C3%A9s/2025/Note%20analyse%20REI_2025.pdf) ; [Le JDD, 18 novembre 2026](https://www.lejdd.fr/politique/retraites-dette-insecurite-lfi-ce-quil-faut-retenir-de-la-grande-interview-de-jordan-bardella-sur-cnews-189033) ; [Édouard Philippe, programme Entreprises et industrie, 18 novembre 2026](https://www.edouardphilippe.fr/programme/entreprises)
+
 ### LFI : 2 Md€ par an pour les outre-mer, 7 % de plus que l'effort actuel de l'État, pour des hôpitaux, des écoles et l'eau partout
 
 *LFI · Budget · 14 décembre 2026 · [Plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », p. 8, mis en ligne en décembre 2026](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_ST_web.pdf)*
