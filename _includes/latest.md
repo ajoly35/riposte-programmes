@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : le pass Sport quadruplé à 200 euros et ouvert aux adultes, sans coût écrit, quand l'État y consacrait 39,2 M€ en 2026
+
+*LFI · Dépenses sociales · 16 décembre 2026 · [Plan thématique « Sport », p. 11, mis en ligne le 11 décembre 2026](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-THEMATIQUE-SPORT_WEB-1.pdf)*
+
+**Ce qu'ils proposent.** Dans son plan sur le sport, mis en ligne le 11 décembre 2026, LFI écrit : « Nous augmenterons son montant à 200 € et étendrons son accès aux enfants de 3 à 18 ans et aux adultes à faibles revenus » (p. 11). Pour financer « la pratique sportive pour tous·tes », elle cite l'élargissement de la taxe Buffet, une taxe sur les équipements sportifs, une taxe sur les transferts et une hausse des prélèvements sur les paris sportifs (p. 11). Le plan ne donne aucun montant, ni pour le coût, ni pour ces recettes.
+
+**Ce que disent les chiffres.** Pour la campagne 2026-2027, le pass Sport vaut 50 euros par enfant, pour les 6 à 17 ans dont le foyer a un quotient familial CAF ou MSA d'au plus 699 euros (Sénat, commission des finances, rapport sur le PLF 2027). Les 200 euros de LFI, c'est donc quatre fois plus. En loi de finances pour 2026, l'État y consacrait 39,2 M€ (même rapport). À public égal, quadrupler l'aide porterait la dépense vers 157 M€, avant même l'ouverture aux 3 à 5 ans et aux adultes. En 2027, ces 39,2 M€ sortent du budget de l'État : le dispositif passe aux caisses d'allocations familiales (projet annuel de performances 2027, p. 41). Le Sénat note que la trajectoire du fonds d'action sociale des CAF « n'intègre pas le financement du Pass'Sport à compter de 2027 » (commission de la culture, PLF 2027, p. 5). Côté recettes, la taxe Buffet que LFI veut élargir rapporte déjà moins que prévu : l'Agence nationale du sport attend 202 M€ nets de ses deux taxes, pour un plafond de 230,5 M€ (même avis, p. 1).
+
+**Riposte 1 : le chiffre.** *Le pass Sport vaut 50 euros ; LFI le porte à 200, soit quatre fois plus, sans dire combien cela coûte.*
+- **Accroche (0 à 3 s).** 50 euros aujourd'hui. 200 euros promis. Qui paie ?
+- **Corps (3 à 24 s).** Le pass Sport aide les familles modestes à payer le club. Il vaut 50 euros cette année. LFI le multiplie par quatre et l'ouvre aux adultes. Son plan ne donne aucun coût.
+- **Chute (24 à 30 s).** Aider les enfants à faire du sport, c'est utile. La question à poser : combien, et payé par qui ?
+- **À l'écran.** « 50 euros, puis 200 : combien ? » ; en bas : LFI, plan Sport, p. 11 ; Sénat, PLF 2027.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; au bord d'un terrain de club, un ballon à la main.
+
+**Riposte 2 : l'exemple.** *En 2025, le pass Sport est passé de 50 à 70 euros, mais les enfants de 6 à 13 ans, hors handicap, ont été écartés ; en 2026, il est revenu à 50 euros.*
+- **Accroche (0 à 3 s).** Le pass Sport a déjà augmenté. Et voilà ce qui s'est passé.
+- **Corps (3 à 24 s).** En 2025, l'aide est passée de 50 à 70 euros. Mais la plupart des enfants de 6 à 13 ans ont perdu le droit d'en profiter. En 2026, ils sont revenus, et l'aide est retombée à 50 euros.
+- **Chute (24 à 30 s).** En 2025, une aide plus forte s'est payée par moins d'enfants aidés. La question à poser à LFI : avec quelle enveloppe ?
+- **À l'écran.** « 70 euros, mais moins d'enfants » ; en bas : Sénat, rapport PLF 2027, sport.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; un calendrier avec 2025 et 2026 entourés.
+
+**Riposte 3 : la meilleure alternative.** *Commencer par l'école, où sont tous les enfants : Édouard Philippe veut qu'ils apprennent tous à nager dès la maternelle. Sur le pass Sport, à vérifier avec le programme.*
+- **Accroche (0 à 3 s).** Le sport pour tous commence à l'école.
+- **Corps (3 à 24 s).** Le pass Sport passe par les familles. L'école, elle, touche tous les enfants. Édouard Philippe veut que tous les enfants apprennent à nager dès la maternelle.
+- **Chute (24 à 30 s).** Une promesse tenue pour chaque enfant, plutôt qu'un chèque sans budget écrit.
+- **À l'écran.** « Tous nageurs dès la maternelle » ; en bas : edouardphilippe.fr, programme École.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; au bord d'une piscine municipale.
+
+**Position d'Édouard.** Sur son site de campagne, Édouard Philippe « veut que tous les enfants apprennent la natation dès l'école maternelle » ([programme École](https://www.edouardphilippe.fr/programme/ecole)). À vérifier : aucune position publique sur le pass Sport ni sur le budget du sport n'a été trouvée pendant cette veille ; son programme ne compte pas encore de rubrique sport.
+
+**Sources.** [LFI, plan thématique Sport, 11 décembre 2026, p. 11](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-THEMATIQUE-SPORT_WEB-1.pdf) ; [Sénat, commission des finances, rapport sur le PLF 2027, mission Sport, jeunesse et vie associative](https://www.senat.fr/rap/l26-156-331/l26-156-331_mono.html) ; [Sénat, commission de la culture, avis sur le PLF 2027, Sport, synthèse, p. 1 et 5](https://www.senat.fr/rap/a26-161-61/a26-161-61-syn.pdf) ; [Projet annuel de performances 2027, mission Sport, jeunesse et vie associative, p. 41](https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1128279/file/PAP%202027%20-%20Sport%20jeunesse%20et%20vie%20associative.pdf) ; [Édouard Philippe, programme École](https://www.edouardphilippe.fr/programme/ecole)
+
 ### RN : 16,2 Md€ d'impôts de production supprimés, dont 8,8 Md€ de CFE qui financent les intercommunalités, sans compensation écrite
 
 *RN · Impôts · 15 décembre 2026 · [Contre-budget 2026 du groupe RN, 23 octobre 2025, p. 4 et 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf)*
