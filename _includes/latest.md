@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : faire annuler par la BCE la dette qu'elle détient, quand la BCE répond que les traités l'interdisent
+
+*LFI · Dette · 17 décembre 2026 · [Contre-budget de LFI « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026, p. 20](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf)*
+
+**Ce qu'ils proposent.** Dans son contre-budget du 14 octobre 2026, LFI écrit : « La BCE pourrait aller plus loin avec les programmes de rachat qu'elle a effectués : geler ou annuler la part des dettes publiques qu'elle possède » (p. 20). Elle ajoute : « Cela ne nécessite pas de révision des traités » et « C'est la solution privilégiée que nous mettrons en œuvre » (p. 20). Elle chiffre la dette détenue par la Banque de France à « 600 milliards et 18 % de notre dette globale » en 2026 (p. 20).
+
+**Ce que disent les chiffres.** La Banque de France donne un autre montant. Au titre des deux programmes de rachat, elle détenait 546 Md€ de dette publique au 31 décembre 2025, et 488 Md€ au 30 juin 2026, en coût amorti (Banque de France, 12 septembre 2026). C'est 58 Md€ de moins en six mois, car les titres arrivés à échéance ne sont plus réinvestis depuis 2023 et 2025 (même source). À la même date, la dette publique s'élevait à 3 595,5 Md€, soit 119,0 % du PIB (INSEE, 29 septembre 2026). Ces 488 Md€ en font donc à peine 14 %, et non 18 %. Sur le droit, la BCE a déjà répondu. Le 5 février 2021, sa présidente écrivait : « l'annulation de dettes publiques par la BCE n'est pas compatible avec les traités ». Elle « enfreindrait l'interdiction du financement monétaire énoncée à l'article 123 » du traité (lettre de la BCE à une eurodéputée LFI). Deux jours plus tard, elle ajoutait : « L'annulation de cette dette est inenvisageable » (BCE, entretien au Journal du Dimanche, 7 février 2021). LFI le reconnaît en creux : la France devrait « convaincre ses partenaires » (p. 20). Le contre-budget ne dit pas ce qui se passe s'ils refusent.
+
+**Riposte 1 : le chiffre.** *La Banque de France détient 488 milliards de dette, pas 600 ; et ce stock fond de lui-même, 58 milliards en six mois.*
+- **Accroche (0 à 3 s).** LFI veut effacer 600 milliards de dette. Ils n'existent pas.
+- **Corps (3 à 24 s).** LFI parle de 600 milliards détenus par la Banque de France. La Banque de France dit 488 milliards, fin juin 2026. Et ce montant baisse tout seul, à mesure que les titres arrivent à échéance.
+- **Chute (24 à 30 s).** Un plan pour la dette commence par le bon chiffre. La question à poser : sur quel montant LFI compte-t-elle ?
+- **À l'écran.** « 600 promis, 488 en réalité » ; en bas : Banque de France, 12 septembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; devant une façade de la Banque de France ou une pile de dossiers.
+
+**Riposte 2 : l'exemple.** *En 2021, une eurodéputée LFI a déjà demandé à la BCE d'annuler ces dettes ; la BCE a répondu par écrit que c'était contraire aux traités.*
+- **Accroche (0 à 3 s).** Cette idée, LFI l'a déjà proposée à la BCE. Voici la réponse.
+- **Corps (3 à 24 s).** En 2021, une eurodéputée LFI a écrit à la BCE pour demander l'annulation. La BCE a répondu non, par écrit. Selon elle, les traités interdisent à une banque centrale de financer les États.
+- **Chute (24 à 30 s).** Une solution « privilégiée » déjà refusée, ce n'est pas un plan. La question à poser : quel est le plan B ?
+- **À l'écran.** « Déjà demandé. Déjà refusé. » ; en bas : BCE, lettre du 5 février 2021.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; une lettre posée sur la table, la phrase clé surlignée.
+
+**Riposte 3 : la meilleure alternative.** *Faire baisser la dette en réduisant le déficit, comme le propose Édouard Philippe : sous 2,5 % du PIB à la fin du quinquennat, avec près de 150 milliards d'économies.*
+- **Accroche (0 à 3 s).** La dette ne s'efface pas. Elle se réduit.
+- **Corps (3 à 24 s).** Pour que la dette baisse, il faut d'abord moins emprunter chaque année. Édouard Philippe veut ramener le déficit sous 2,5 % de la richesse nationale. Cela représente près de 150 milliards d'économies sur le quinquennat.
+- **Chute (24 à 30 s).** Un effort décidé en France, plutôt qu'un pari sur une décision de Francfort.
+- **À l'écran.** « Déficit sous 2,5 % du PIB » ; en bas : edouardphilippe.fr, Comptes publics, 18 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; à une table de cuisine, une calculatrice et des factures.
+
+**Position d'Édouard.** Sur son site de campagne (mise à jour du 18 novembre 2026), Édouard Philippe « veut remettre les finances du pays en ordre, réduire le déficit et faire baisser la dette ». Il vise à « ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d'économies » ([programme Comptes publics](https://www.edouardphilippe.fr/programme/comptes-publics)). À vérifier : aucune position publique sur l'annulation de la dette détenue par la BCE n'a été trouvée pendant cette veille.
+
+**Sources.** [LFI, contre-budget « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026, p. 20](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf) ; [Banque de France, « Précisions sur le programme de détention de la dette publique par la Banque de France », 12 septembre 2026](https://www.banque-france.fr/fr/communiques-de-presse/precisions-sur-le-programme-de-detention-de-la-dette-publique-par-la-banque-de-france) ; [INSEE, Informations rapides n° 239, dette au deuxième trimestre 2026, 29 septembre 2026](https://www.insee.fr/fr/statistiques/9053525) ; [BCE, lettre de la présidente à une eurodéputée, 5 février 2021](https://www.ecb.europa.eu/ecb/access_to_documents/document/correspondence/shared/data/ecb.dr.cor20210205Aubry.fr.pdf) ; [BCE, entretien au Journal du Dimanche, 7 février 2021](https://www.ecb.europa.eu/press/inter/date/2021/html/ecb.in210207~f6e34f3b90.fr.html) ; [Édouard Philippe, programme Comptes publics, 18 novembre 2026](https://www.edouardphilippe.fr/programme/comptes-publics)
+
 ### LFI : le pass Sport quadruplé à 200 euros et ouvert aux adultes, sans coût écrit, quand l'État y consacrait 39,2 M€ en 2026
 
 *LFI · Dépenses sociales · 16 décembre 2026 · [Plan thématique « Sport », p. 11, mis en ligne le 11 décembre 2026](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-THEMATIQUE-SPORT_WEB-1.pdf)*
