@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : 670 M€ dès la première année pour l'eau en Guadeloupe, quand le syndicat de l'eau a payé 32,4 M€ de travaux en 2024
+
+*LFI · Dépenses publiques · 18 décembre 2026 · [Plan thématique « Comment nous allons garantir le droit à l'eau et à l'assainissement en Guadeloupe », p. 6, 15 et 18, mis en ligne le 17 décembre 2026](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN_THEMATIQUE_EAU_GUADELOUPE_ST.pdf)*
+
+**Ce qu'ils proposent.** Dans son plan pour l'eau en Guadeloupe, mis en ligne le 17 décembre 2026, LFI écrit : « L'État prendra en charge intégralement la reconstruction du réseau d'eau en Guadeloupe » (p. 6). Le plan engage « 2,3 milliards d'euros dès la première année, dont environ 670 millions décaissés dans l'année » (p. 15). L'État reprend aussi la dette du syndicat de l'eau (p. 6). Le tout est payé par le budget de l'État, plus une taxe sur l'eau embouteillée exportée, des redevances industrielles, des fonds européens et des prêts bonifiés, sans montant pour chacun (p. 15 et 18).
+
+**Ce que disent les chiffres.** Le tableau du plan totalise 2 295 M€ (p. 15). Les 670 M€ de la première année comprennent 120 M€ d'urgence et 200 M€ de reprise de dettes (p. 15). Il reste 350 M€ de travaux et d'ingénierie la première année (axes B à E, p. 15). Or le syndicat de l'eau de Guadeloupe (SMGEAG) a payé 11,2 M€ de travaux en 2023, pour 25 M€ prévus, et 32,4 M€ en 2024, pour 42,5 M€ annoncés (chambre régionale des comptes, rapport délibéré le 1er avril 2025, p. 115). Les 350 M€ de LFI, c'est près de onze fois ce qui a été payé en 2024. Le plan accéléré en cours, signé le 6 août 2024, compte 213 M€, dont 166 M€ de travaux confiés au syndicat (même rapport, p. 113). La chambre écrit que le rythme de paiement « ne permettra pas d'atteindre les 166 M€ » avant la fin du premier semestre 2026 (p. 115). Elle cite parmi les causes l'absence de quorum des élus à la commission d'appel d'offres (p. 115). LFI le reconnaît : ce plan de 213 M€ « a buté sur le manque d'entreprises et d'ingénierie locales » (p. 18). Sa réponse : des procédures dérogatoires, des ingénieurs de l'État et des entreprises extérieures (p. 18).
+
+**Riposte 1 : le chiffre.** *LFI prévoit 350 millions de travaux la première année ; en 2024, le syndicat de l'eau en a payé 32,4.*
+- **Accroche (0 à 3 s).** 350 millions de travaux en un an. En 2024 : 32.
+- **Corps (3 à 24 s).** En 2024, le syndicat de l'eau de Guadeloupe a payé 32,4 millions de travaux. LFI veut en faire près de onze fois plus dès la première année. Le plan déjà signé, bien plus petit, n'avance pas au rythme prévu.
+- **Chute (24 à 30 s).** L'eau au robinet ne dépend pas que de l'argent promis. La question à poser : qui fera les travaux, et en combien de temps ?
+- **À l'écran.** « 32 millions payés, 350 promis » ; en bas : chambre régionale des comptes, 2025, p. 115.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; devant une tranchée de chantier, un tuyau neuf posé au sol.
+
+**Riposte 2 : l'exemple.** *En 2023, il était prévu 25 millions de travaux ; 11,2 millions ont été payés.*
+- **Accroche (0 à 3 s).** En Guadeloupe, l'argent pour l'eau existe déjà. Il n'est pas dépensé.
+- **Corps (3 à 24 s).** En 2023, le plan prévoyait 25 millions de travaux. 11,2 millions ont été payés, moins de la moitié. La chambre régionale des comptes cite des appels d'offres bloqués, faute d'élus présents.
+- **Chute (24 à 30 s).** Avant d'ajouter des milliards, il faut savoir dépenser les millions. La question à poser : comment LFI débloque-t-elle les chantiers ?
+- **À l'écran.** « 25 millions prévus, 11 payés » ; en bas : chambre régionale des comptes, 2025.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; un robinet sec, un seau d'eau posé à côté.
+
+**Riposte 3 : la meilleure alternative.** *Tenir d'abord les engagements déjà pris : Édouard Philippe veut « un État qui tienne enfin ses promesses » outre-mer ; pour l'eau en Guadeloupe, à vérifier avec le programme.*
+- **Accroche (0 à 3 s).** Pour l'eau, la promesse ne suffit pas. Il faut finir les chantiers.
+- **Corps (3 à 24 s).** Un plan de 213 millions est déjà signé pour l'eau en Guadeloupe. Il n'avance pas au rythme prévu. Édouard Philippe veut un État qui tienne ses promesses outre-mer, plutôt que d'en faire de nouvelles.
+- **Chute (24 à 30 s).** Finir ce qui est financé, chantier par chantier : c'est la première promesse à tenir.
+- **À l'écran.** « Finir les chantiers déjà financés » ; en bas : edouardphilippe.fr, programme Outre-mer.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; devant un château d'eau ou un réservoir.
+
+**Position d'Édouard.** Sur son site de campagne (mise à jour du 18 novembre 2026), Édouard Philippe « veut un État qui tienne enfin ses promesses pour les territoires ultramarins, plutôt que d'en faire de nouvelles ». Il veut « garantir dans la durée, jusqu'en 2032, les financements de l'eau à Mayotte ». Il « proposera des mesures spécifiques pour chacun des territoires ultramarins » ([programme Outre-mer](https://www.edouardphilippe.fr/programme/outre-mer)). À vérifier : aucune position publique sur l'eau en Guadeloupe n'a été trouvée pendant cette veille.
+
+**Sources.** [LFI, plan thématique « Comment nous allons garantir le droit à l'eau et à l'assainissement en Guadeloupe », 17 décembre 2026, p. 6, 15 et 18](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN_THEMATIQUE_EAU_GUADELOUPE_ST.pdf) ; [Chambre régionale des comptes Guadeloupe, rapport d'observations définitives sur le SMGEAG, compétence eau potable, délibéré le 1er avril 2025, p. 113 et 115](https://www.ccomptes.fr/fr/publications/syndicat-mixte-de-gestion-de-leau-et-de-lassainissement-de-guadeloupe-smgeag) ; [Édouard Philippe, programme Outre-mer, 18 novembre 2026](https://www.edouardphilippe.fr/programme/outre-mer)
+
 ### LFI : faire annuler par la BCE la dette qu'elle détient, quand la BCE répond que les traités l'interdisent
 
 *LFI · Dette · 17 décembre 2026 · [Contre-budget de LFI « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026, p. 20](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf)*
