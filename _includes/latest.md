@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### RN : 10 % de plus pour les outre-mer, « près de trois milliards sur le quinquennat », un montant qui ne correspond à aucune base
+
+*RN · Dépenses publiques · 21 décembre 2026 · [Présentation du projet du RN pour les outre-mer, 27 novembre 2026, rapportée par LCP](https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux)*
+
+**Ce qu'ils proposent.** Le 27 novembre 2026, Jordan Bardella a annoncé « un relèvement de 10 % de l'effort de l'État dans les outre-mer, soit près de trois milliards d'euros sur le quinquennat » (LCP, 27 novembre 2026). Le même jour, Outre-mer La 1ère rapporte un ministère « doté d'un budget augmenté de 10 %, soit près de 3 milliards d'euros supplémentaires ». Marine Le Pen promet aussi « à chaque résident un aller-retour annuel vers l'Hexagone, à un prix contraint » (LCP). Aucun coût n'est donné pour ce billet.
+
+**Ce que disent les chiffres.** En 2027, l'effort global de l'État pour les outre-mer est prévu à 28,11 Md€ de crédits de paiement, dépenses fiscales comprises (document de politique transversale Outre-mer, PLF 2027, p. 10). 10 % de plus, c'est 2,8 Md€ par an. Sur cinq ans, si la hausse vaut dès la première année, cela fait environ 14 Md€, et non 3. Si les 10 % portent sur le seul budget du ministère, la mission « Outre-mer » compte 3,74 Md€ de crédits de paiement en 2027 (projet annuel de performances 2027, p. 8). 10 % de plus, c'est alors 374 M€ par an, environ 1,9 Md€ sur cinq ans. Les « près de trois milliards sur le quinquennat » ne correspondent donc à aucune des deux bases. Ils ressemblent à une seule année de hausse sur l'effort global. Pour comparer : le PLF 2027 augmente déjà de 9 % à périmètre constant les crédits de paiement de la mission (même document, p. 8). Et l'effort global de l'État a augmenté de 8,3 Md€ en crédits de paiement depuis 2017, soit 50 % de plus (document de politique transversale, p. 10). Pour le billet aller-retour, l'État consacre 82 M€ à la continuité territoriale en 2027, 4,6 % de moins qu'en 2026 (projet annuel de performances 2027, p. 12). Le RN ne dit ni quel prix il fixe, ni qui paie la différence.
+
+**Riposte 1 : le chiffre.** *10 % de l'effort de l'État outre-mer, c'est 2,8 milliards par an, pas 3 milliards en cinq ans.*
+- **Accroche (0 à 3 s).** 10 % de plus pour les outre-mer. Mais 10 % de quoi ?
+- **Corps (3 à 24 s).** L'État consacre 28 milliards par an aux outre-mer. 10 % de plus, c'est 2,8 milliards chaque année. Le RN annonce près de 3 milliards pour tout le quinquennat.
+- **Chute (24 à 30 s).** Une promesse se juge à son chiffre. La question à poser : 3 milliards par an, ou en cinq ans ?
+- **À l'écran.** « 10 % de quoi ? » ; en bas : document de politique transversale Outre-mer, PLF 2027, p. 10.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une calculatrice posée sur un document budgétaire.
+
+**Riposte 2 : l'exemple.** *L'effort de l'État pour les outre-mer a déjà augmenté de moitié depuis 2017, de 8,3 milliards.*
+- **Accroche (0 à 3 s).** Depuis 2017, l'État dépense déjà 50 % de plus outre-mer.
+- **Corps (3 à 24 s).** En dix ans, l'effort de l'État a augmenté de 8,3 milliards par an. Le budget 2027 ajoute encore 9 % au ministère. Le RN promet 10 %, sans dire sur quelle base.
+- **Chute (24 à 30 s).** Plus d'argent ne suffit pas, il faut savoir ce qu'il change. La question à poser : quel résultat pour les habitants ?
+- **À l'écran.** « Déjà + 50 % depuis 2017 » ; en bas : document de politique transversale Outre-mer, PLF 2027.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; un graphique simple en barres, imprimé et tenu à la main.
+
+**Riposte 3 : la meilleure alternative.** *Agir sur les prix plutôt que promettre de l'argent public : Édouard Philippe veut faire jouer la concurrence sur les liaisons vers l'extérieur.*
+- **Accroche (0 à 3 s).** Un billet moins cher, ça ne se décrète pas.
+- **Corps (3 à 24 s).** Le RN promet un aller-retour par an à prix contraint, sans dire qui paie. Édouard Philippe veut agir sur les prix plutôt que promettre de l'argent public. Il propose plus de concurrence sur les liaisons vers l'extérieur.
+- **Chute (24 à 30 s).** Faire baisser les prix pour tous, plutôt qu'un billet payé par l'impôt.
+- **À l'écran.** « Agir sur les prix » ; en bas : edouardphilippe.fr, programme Outre-mer, 18 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; dans un hall d'aéroport, un panneau des départs derrière.
+
+**Position d'Édouard.** Sur son site de campagne (mise à jour du 18 novembre 2026), Édouard Philippe « veut agir sur les prix plutôt que de promettre de l'argent public, devenu rare ». Il propose « de faire jouer la concurrence sur les mobilités, pour les liaisons vers l'extérieur comme pour les transports en commun ». Il veut « un État qui tienne enfin ses promesses pour les territoires ultramarins, plutôt que d'en faire de nouvelles » ([programme Outre-mer](https://www.edouardphilippe.fr/programme/outre-mer)). À vérifier : aucun montant total de dépenses pour les outre-mer n'a été trouvé dans son programme pendant cette veille.
+
+**Sources.** [LCP, « Pouvoir d'achat, sécurité, aller-retour dans l'Hexagone : ce que promet Marine Le Pen aux outre-mer pour 2027 », 27 novembre 2026](https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux) ; [Outre-mer La 1ère, 27 novembre 2026](https://la1ere.franceinfo.fr/je-veux-unir-a-nouveau-la-france-continentale-et-celle-du-grand-large-dans-un-meme-destin-republicain-marine-le-pen-presente-son-programme-pour-les-outre-mer-1762217.html) ; [Document de politique transversale Outre-mer, annexe au PLF 2027, p. 10](https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1129675/file/4-DPT%202027%20-%20Outre-Mer.pdf) ; [Projet annuel de performances 2027, mission Outre-mer, p. 8 et 12](https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1128249/file/PAP%202027%20-%20Outre-mer.pdf) ; [Édouard Philippe, programme Outre-mer, 18 novembre 2026](https://www.edouardphilippe.fr/programme/outre-mer)
+
 ### LFI : 670 M€ dès la première année pour l'eau en Guadeloupe, quand le syndicat de l'eau a payé 32,4 M€ de travaux en 2024
 
 *LFI · Dépenses publiques · 18 décembre 2026 · [Plan thématique « Comment nous allons garantir le droit à l'eau et à l'assainissement en Guadeloupe », p. 6, 15 et 18, mis en ligne le 17 décembre 2026](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN_THEMATIQUE_EAU_GUADELOUPE_ST.pdf)*
