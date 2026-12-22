@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : le « 100 % Sécu » doit économiser « près de 10 milliards » de frais de gestion, plus que tout ce que coûte la gestion des complémentaires
+
+*LFI · Dépenses sociales · 22 décembre 2026 · [Plan « Reconstruire notre système de santé », p. 20](https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf)*
+
+**Ce qu'ils proposent.** Le plan santé de LFI, mis en ligne le 4 novembre 2026, veut « intégrer les complémentaires privées à la Sécurité sociale ». Il affirme : « transférer l'activité et les emplois des complémentaires vers la Sécurité sociale, c'est économiser près de 10 milliards d'euros de frais de gestion à rediriger vers le remboursement des soins » (p. 20). Il ajoute que la mesure est « simple à financer » par « la transformation des primes versées aux complémentaires en cotisations sociales » (p. 20).
+
+**Ce que disent les chiffres.** Le même plan écrit, page 10, que les charges de gestion des complémentaires « ont atteint 8,8 milliards d'euros » en 2024. C'est le chiffre de la DREES : 8,8 Md€ en 2024, contre 8,3 Md€ en 2023 (rapport 2025 sur les organismes complémentaires, p. 8). Les comptes de la santé donnent 8,7 Md€ (DREES, fiche 24, p. 138). Supprimer toute la gestion des complémentaires ne peut donc pas économiser 10 Md€. Le plan dit aussi que la Sécurité sociale dépense 2 centimes de gestion par euro cotisé. Appliqué aux 46,5 Md€ de cotisations aujourd'hui versées aux complémentaires (DREES, p. 6), cela fait environ 0,9 Md€ de gestion nouvelle. Avec les propres ratios du plan, l'économie nette tombe autour de 7,9 Md€. Le plan écrit aussi « 17 centimes » de frais par euro cotisé : la DREES mesure 19 % des cotisations en 2024 (p. 8). Enfin, la mesure transforme 46,5 Md€ de primes en cotisations sociales, soit plus de cinq fois les frais de gestion en jeu. Le plan ne dit ni à quel taux, ni sur quels revenus. Les complémentaires financent 12,8 % de la consommation de soins et de biens médicaux en 2024 (DREES, p. 7).
+
+**Riposte 1 : le chiffre.** *On ne peut pas économiser 10 milliards sur une dépense qui en coûte 8,8.*
+- **Accroche (0 à 3 s).** 10 milliards d'économies. Sur une dépense de 8,8 milliards.
+- **Corps (3 à 24 s).** LFI veut fondre les mutuelles dans la Sécurité sociale. Elle promet près de 10 milliards d'économies de gestion. Or toute la gestion des complémentaires coûte 8,8 milliards, selon son propre plan.
+- **Chute (24 à 30 s).** Une bonne réforme commence par un chiffre juste. La question à poser : d'où viennent les 10 milliards ?
+- **À l'écran.** « 10 milliards sur 8,8 ? » ; en bas : LFI, plan santé, p. 10 et 20 ; DREES 2025.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; le plan santé ouvert à la page 20, le chiffre surligné.
+
+**Riposte 2 : l'exemple.** *Pour 8,8 milliards de frais, 46,5 milliards de primes deviennent des cotisations obligatoires.*
+- **Accroche (0 à 3 s).** Votre mutuelle disparaît. Sa facture, non.
+- **Corps (3 à 24 s).** Les Français versent 46,5 milliards par an aux complémentaires. Avec le 100 % Sécu, cette somme devient une cotisation sociale. C'est cinq fois plus que les frais de gestion économisés.
+- **Chute (24 à 30 s).** Le débat mérite d'être posé sur la vraie somme. La question à poser : quel taux, et sur qui ?
+- **À l'écran.** « 46,5 milliards à refinancer » ; en bas : DREES, rapport 2025, p. 6.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; une carte de mutuelle posée sur une fiche de paie.
+
+**Riposte 3 : la meilleure alternative.** *Dépenser mieux plutôt que changer de payeur : Édouard Philippe veut l'équilibre de l'Assurance maladie sans nouvel impôt.*
+- **Accroche (0 à 3 s).** Changer de payeur ne fait pas baisser la facture.
+- **Corps (3 à 24 s).** Le coût des soins reste le même, que paie la mutuelle ou la Sécu. Édouard Philippe veut rétablir l'équilibre de l'Assurance maladie sans nouvel impôt. Il vise moins d'examens inutiles et d'hospitalisations évitables.
+- **Chute (24 à 30 s).** Dépenser mieux, sans hausse du reste à charge, plutôt que lever 46 milliards de cotisations.
+- **À l'écran.** « Dépenser mieux, pas plus » ; en bas : edouardphilippe.fr, programme Santé, 30 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; dans un cabinet médical, une carte Vitale à la main.
+
+**Position d'Édouard.** Sur son site de campagne (mise à jour du 30 novembre 2026), Édouard Philippe « rétablira l'équilibre de l'Assurance maladie sans nouvel impôt ». Il écrit : « L'objectif n'est pas de dépenser moins, mais de dépenser mieux : moins d'examens inutiles, de prescriptions inadaptées et d'hospitalisations évitables. » Il « ne propose ni déremboursement général, ni hausse du reste à charge » ([programme Santé](https://www.edouardphilippe.fr/programme/sante)). À vérifier : aucune position sur l'avenir des complémentaires santé n'a été trouvée dans son programme pendant cette veille.
+
+**Sources.** [LFI, plan « Reconstruire notre système de santé », novembre 2026, p. 10 et 20](https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf) ; [DREES, rapport 2025 sur la situation financière des organismes complémentaires, principaux enseignements, p. 6 à 8, 17 décembre 2025](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/Principaux%20enseignements.pdf) ; [DREES, Les dépenses de santé en 2024, fiche 24, p. 138, septembre 2025](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-09/CNS%20-%20Fiche%2024%20-%20Les%20d%C3%A9penses%20de%20gestion%20du%20syst%C3%A8me%20de%20sant%C3%A9.pdf) ; [Édouard Philippe, programme Santé, 30 novembre 2026](https://www.edouardphilippe.fr/programme/sante)
+
 ### RN : 10 % de plus pour les outre-mer, « près de trois milliards sur le quinquennat », un montant qui ne correspond à aucune base
 
 *RN · Dépenses publiques · 21 décembre 2026 · [Présentation du projet du RN pour les outre-mer, 27 novembre 2026, rapportée par LCP](https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux)*
