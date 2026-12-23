@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : 140 Md€ de Livret A en plus pour un pôle public bancaire, quand la Caisse des dépôts garde déjà 203 Md€ en placements financiers
+
+*LFI · Industrie et épargne · 23 décembre 2026 · [Dossier de presse « Pour un pôle public bancaire au service des besoins », p. 13 et 14](https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST-1.pdf)*
+
+**Ce qu'ils proposent.** Dans son dossier de presse mis en ligne le 28 octobre 2026, LFI veut faire passer de 60 % à 80 % la part de l'épargne des livrets réglementés confiée au pôle public, « ce qui permettra de drainer 140 Md€ supplémentaires » (p. 13). Elle veut aussi relever le plafond du Livret A « de 23 000 à 30 000 € » pour « dégager d'emblée 40 Md€ supplémentaires », et porter sa rémunération « à un niveau au moins égal au taux d'inflation », le tout « sans peser sur le budget de l'État » (p. 13). L'objectif est d'injecter « non plus 100 Md€ mais 200 Md€ par an dans l'économie » (p. 14).
+
+**Ce que disent les chiffres.** Fin 2025, le Livret A, le LDDS et le LEP comptent 699,1 Md€ d'encours. La Caisse des dépôts en centralise 59,5 %, soit 406,5 Md€ (rapport annuel du Fonds d'épargne 2025, p. 7). Passer à 80 % ferait environ 153 Md€ de plus : l'ordre de grandeur de LFI est juste. Mais l'argent centralisé n'est pas le frein. Sur ces 406,5 Md€, le Fonds d'épargne a 244,9 Md€ de prêts en cours et 203,3 Md€ placés en actifs financiers (p. 2). Entre 2019 et 2024, l'épargne centralisée a augmenté de 135 Md€, et les prêts de 30 Md€ seulement. Les placements financiers atteignaient fin 2024 la moitié des encours (p. 3). Et cela malgré un record de 41,7 Md€ de prêts nouveaux en 2025 (p. 3). Sur la rémunération : le Livret A rapporte 1,7 % depuis le 1er août 2026 (service-public.fr), pour une inflation de 2,9 % sur un an en novembre 2026 (Insee, estimation provisoire). Chaque point de taux en plus sur 699,1 Md€ coûte environ 7 Md€ d'intérêts par an. Les prêts du Fonds d'épargne sont indexés sur ce taux (rapport, p. 40) : LFI prévoit elle-même des « aides à la pierre » pour compenser les bailleurs sociaux (p. 13, note 3), sans en donner le coût.
+
+**Riposte 1 : le chiffre.** *La Caisse des dépôts garde déjà 203 milliards d'épargne en placements financiers, plutôt qu'en prêts.*
+- **Accroche (0 à 3 s).** 140 milliards de plus pour prêter. Il y en a déjà 203 qui ne sont pas prêtés.
+- **Corps (3 à 24 s).** LFI veut prendre plus d'argent du Livret A pour une banque publique. Mais la Caisse des dépôts a déjà 203 milliards placés sur les marchés, pas prêtés. Le problème n'est pas l'argent, ce sont les projets.
+- **Chute (24 à 30 s).** Avant de prendre plus d'épargne, il faut des projets prêts à financer. La question à poser : lesquels ?
+- **À l'écran.** « 203 milliards déjà non prêtés » ; en bas : Caisse des dépôts, rapport Fonds d'épargne 2025, p. 2.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; un livret A posé sur le rapport de la Caisse des dépôts.
+
+**Riposte 2 : l'exemple.** *De 2019 à 2024, l'épargne centralisée a augmenté de 135 milliards, les prêts de 30 milliards.*
+- **Accroche (0 à 3 s).** On a déjà fait l'expérience. Elle a duré cinq ans.
+- **Corps (3 à 24 s).** Après le Covid, les Français ont rempli leurs livrets. La Caisse des dépôts a reçu 135 milliards de plus. Elle n'en a prêté que 30 de plus.
+- **Chute (24 à 30 s).** Plus d'épargne ne fait pas plus d'usines. La question à poser : qui empruntera ces 140 milliards ?
+- **À l'écran.** « 135 milliards reçus, 30 prêtés » ; en bas : Caisse des dépôts, rapport Fonds d'épargne 2025, p. 3.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; deux piles de pièces de hauteur très différente sur une table.
+
+**Riposte 3 : la meilleure alternative.** *Diriger l'épargne vers les entreprises plutôt que vers une banque publique : Édouard Philippe propose un « livret capital France ».*
+- **Accroche (0 à 3 s).** Votre épargne peut financer nos entreprises. Sans passer par l'État.
+- **Corps (3 à 24 s).** LFI veut confier plus de Livret A à une banque publique. Édouard Philippe propose un « livret capital France ». Il veut diriger l'épargne qui dort vers nos entreprises.
+- **Chute (24 à 30 s).** L'épargne des Français doit aller là où sont les projets : dans les entreprises.
+- **À l'écran.** « Un livret pour nos entreprises » ; en bas : edouardphilippe.fr, programme Entreprises et industrie, 18 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; dans un atelier, une machine en marche derrière.
+
+**Position d'Édouard.** Sur son site de campagne (mise à jour du 18 novembre 2026), Édouard Philippe propose « un « livret capital France » et des fonds de capitalisation pour diriger l'épargne vers nos entreprises ». Il écrit : « C'est un livret d'épargne qu'Édouard Philippe veut créer pour mobiliser l'épargne qui dort sur les comptes des Français et la diriger vers nos champions technologiques » ([programme Entreprises et industrie](https://www.edouardphilippe.fr/programme/entreprises)). À vérifier : aucune position sur le Livret A, son plafond ou la Caisse des dépôts n'a été trouvée dans son programme pendant cette veille.
+
+**Sources.** [LFI, dossier de presse « Pour un pôle public bancaire au service des besoins », octobre 2026, p. 13 et 14](https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST-1.pdf) ; [Caisse des dépôts, rapport annuel du Fonds d'épargne 2025, p. 2, 3, 7 et 40, 2026](https://www.caissedesdepots.fr/sites/cdc.fr/files/2026-05/Rapport_fonds_d_epargne_2025.pdf) ; [Service-public.fr, Livret A, taux du 1er août 2026 au 31 janvier 2027](https://www.service-public.gouv.fr/particuliers/vosdroits/F2365) ; [Insee, Informations rapides n° 295, 27 novembre 2026](https://www.insee.fr/fr/statistiques/9161375) ; [Édouard Philippe, programme Entreprises et industrie, 18 novembre 2026](https://www.edouardphilippe.fr/programme/entreprises)
+
 ### LFI : le « 100 % Sécu » doit économiser « près de 10 milliards » de frais de gestion, plus que tout ce que coûte la gestion des complémentaires
 
 *LFI · Dépenses sociales · 22 décembre 2026 · [Plan « Reconstruire notre système de santé », p. 20](https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf)*
