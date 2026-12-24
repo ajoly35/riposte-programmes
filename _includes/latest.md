@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : la cantine gratuite chiffrée à 3,6 Md€, quand les familles paient déjà environ 6 Md€ par an
+
+*LFI · Dépenses sociales · 24 décembre 2026 · [Contre-budget de LFI « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026, p. 9](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf)*
+
+**Ce qu'ils proposent.** Dans son contre-budget publié le 14 octobre 2026, LFI écrit : « Nous mettrons en place la gratuité de la cantine scolaire, pour 3,6 milliards d'euros » (p. 9). Ses accords de coalition, mis à jour le 18 décembre 2026, parlent d'une « cantine scolaire gratuite, locale et 100 % bio ».
+
+**Ce que disent les chiffres.** La cantine des écoles, collèges et lycées coûte « environ 12 Md€ » par an. Ce coût est « réparti à part égale entre les collectivités locales et les familles » : les familles paient donc environ 6 Md€ (HCFEA, Conseil de la famille, novembre 2024, p. 4). La gratuité « tous niveaux confondus » coûterait « 7 à 9 Md€ par an » aux finances publiques (p. 8). Les 3,6 Md€ de LFI font à peine plus de la moitié du bas de cette fourchette. Un repas coûte en moyenne 8 à 8,5 euros (p. 7). Pour une famille avec un enfant en primaire, la cantine coûte environ 600 euros par an (p. 7). Le « 100 % bio » va bien au-delà de la loi Egalim, qui impose 20 % de bio : en 2023, environ une commune sur cinq respectait ses seuils (p. 5). Le contre-budget ne dit pas qui paierait : la cantine relève des communes, des départements et des régions (p. 5). Aujourd'hui, l'aide ciblée existe : la « cantine à 1 € » a subventionné environ 15 millions de repas en 2022-2023, pour environ 45 M€ (p. 9).
+
+**Riposte 1 : le chiffre.** *Les familles paient déjà environ 6 milliards par an pour la cantine. LFI budgète 3,6 milliards.*
+- **Accroche (0 à 3 s).** La cantine gratuite pour 3,6 milliards. Les familles en paient déjà 6.
+- **Corps (3 à 24 s).** La cantine scolaire coûte 12 milliards par an. Les familles en paient la moitié. Le Haut Conseil de la famille chiffre la gratuité à 7 à 9 milliards par an.
+- **Chute (24 à 30 s).** Une promesse doit avoir son vrai prix. La question à poser : qui paie les milliards qui manquent ?
+- **À l'écran.** « Gratuité : 7 à 9 milliards » ; en bas : HCFEA, Conseil de la famille, novembre 2024, p. 8.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; un plateau de cantine posé sur une table.
+
+**Riposte 2 : l'exemple.** *La « cantine à 1 € » existe déjà pour les familles modestes : environ 45 millions d'euros en 2022-2023.*
+- **Accroche (0 à 3 s).** La cantine à 1 euro existe déjà. Elle coûte 45 millions.
+- **Corps (3 à 24 s).** Depuis 2019, l'État aide des communes rurales à servir des repas à 1 euro. En 2022-2023, cela a fait 15 millions de repas. La gratuité pour tous coûterait plus de cent fois plus.
+- **Chute (24 à 30 s).** Avant de payer pour tous, aidons d'abord ceux qui en ont besoin. La question à poser : pourquoi pas étendre ce qui marche ?
+- **À l'écran.** « 45 millions contre 7 milliards » ; en bas : HCFEA, Conseil de la famille, novembre 2024, p. 8 et 9.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; devant une école de village, à l'heure du déjeuner.
+
+**Riposte 3 : la meilleure alternative.** *Aider les familles selon leur revenu : Édouard Philippe propose une allocation de 350 € dès le premier enfant, dégressive avec le revenu.*
+- **Accroche (0 à 3 s).** Aider les familles, oui. Mais d'abord celles qui en ont besoin.
+- **Corps (3 à 24 s).** La cantine gratuite paie aussi le repas des familles aisées. Édouard Philippe propose une allocation de 350 euros dès le premier enfant. Elle baisse quand le revenu monte.
+- **Chute (24 à 30 s).** L'argent public doit aller d'abord aux familles qui en ont besoin.
+- **À l'écran.** « 350 € dès le premier enfant » ; en bas : edouardphilippe.fr, programme Famille, 18 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; dans une cuisine familiale, un cartable sur la chaise.
+
+**Position d'Édouard.** Sur son site de campagne (mise à jour du 18 novembre 2026), Édouard Philippe propose de « créer une allocation familiale unique de 350 € dès le premier enfant ». Il précise qu'« elle sera dégressive avec le revenu » ([programme Famille](https://www.edouardphilippe.fr/programme/famille)). À vérifier : aucune position sur la cantine scolaire ou la « cantine à 1 € » n'a été trouvée dans ses pages École et Famille pendant cette veille.
+
+**Sources.** [LFI, contre-budget « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026, p. 9](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf) ; [LFI, « Les accords de coalition », mis à jour le 18 décembre 2026](https://melenchon2027.fr/programme/les-accords-de-coalition/) ; [HCFEA, Conseil de la famille, « La restauration scolaire : un enjeu majeur de politique publique », synthèse, 12 novembre 2024, p. 4, 5, 7, 8 et 9](https://hcfea.gouv.fr/sites/hcfea/files/files-spip/pdf/la_restauration_scolaire_synthe_se.pdf) ; [Édouard Philippe, programme Famille, 18 novembre 2026](https://www.edouardphilippe.fr/programme/famille)
+
 ### LFI : 140 Md€ de Livret A en plus pour un pôle public bancaire, quand la Caisse des dépôts garde déjà 203 Md€ en placements financiers
 
 *LFI · Industrie et épargne · 23 décembre 2026 · [Dossier de presse « Pour un pôle public bancaire au service des besoins », p. 13 et 14](https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST-1.pdf)*
