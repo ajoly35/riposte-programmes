@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### RN : la TVA sur l'énergie à 5,5 %, 10,96 Md€ par an, quand le droit européen interdit le taux réduit sur l'essence et le fioul
+
+*RN · Prix de l'énergie · 25 décembre 2026 · [Contre-budget 2026 du groupe RN, 23 octobre 2025, p. 4 et 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf)*
+
+**Ce qu'ils proposent.** Dans son contre-budget présenté le 23 octobre 2025, le groupe RN inscrit une « Baisse de la TVA sur les énergies (gaz, électricité, carburants, bois, fioul) » pour 10,96 Md€ (p. 4 et 7). Son programme de juin 2024 prévoyait déjà la « Baisse de la TVA sur l'ensemble des produits énergétiques » (p. 4). Le 15 décembre 2026, à La Réunion, Marine Le Pen « réitère sa proposition de réduire la TVA sur l'énergie à 5,5 % » (Outre-mer La 1ère).
+
+**Ce que disent les chiffres.** Le 18 décembre 2026, le gazole coûtait 1,89 euro le litre en moyenne, toutes taxes comprises (ministère de la Transition écologique, p. 6). Passer la TVA de 20 % à 5,5 % ferait baisser ce prix d'environ 23 centimes, si les distributeurs répercutent toute la baisse. Bercy rappelle que cette répercussion « peut être limitée et transitoire » (réponse publiée au JO le 11 juin 2024). Surtout, le droit européen ne le permet pas pour tout. Les carburants et le fioul « ne figurent pas parmi les biens » qui peuvent avoir un taux réduit de TVA (même réponse). L'électricité y a droit. Le gaz naturel et le bois de chauffage seulement « jusqu'au 1er janvier 2030 » (directive (UE) 2022/542, texte du Conseil 5442/22, p. 25 et 38). Et outre-mer, « la TVA n'est pas applicable sur les produits pétroliers » (ministère, guide 2026 de la fiscalité des énergies, p. 6). Pour comparer le coût : de 2021 à 2024, toutes les aides au gaz et aux carburants proportionnelles à la consommation devaient atteindre « plus de 17 Md€ » (Cour des comptes, mars 2024, synthèse p. 13). La baisse du RN coûterait autant en moins de deux ans. La Cour juge aussi que ces aides, « à 90 % » non ciblées selon les revenus, ont « augmenté les émissions de CO2 liées aux transports » (p. 7 et 13).
+
+**Riposte 1 : le chiffre.** *Le RN chiffre lui-même sa baisse à près de 11 milliards par an, versés à tous, sans regarder le revenu.*
+- **Accroche (0 à 3 s).** 11 milliards par an. Pour le gros rouleur comme pour le petit.
+- **Corps (3 à 24 s).** Le RN veut baisser la TVA sur l'essence, le gaz et l'électricité. Il chiffre la mesure lui-même : près de 11 milliards par an. Plus on consomme, plus on touche.
+- **Chute (24 à 30 s).** L'argent public doit aller d'abord à ceux qui n'ont pas le choix. La question à poser : pourquoi aider aussi ceux qui n'en ont pas besoin ?
+- **À l'écran.** « 11 milliards par an, pour tous » ; en bas : contre-budget du groupe RN, octobre 2025, p. 7.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; devant une pompe à essence, la colonne des prix derrière.
+
+**Riposte 2 : l'exemple.** *En 2022, les boucliers et la remise à la pompe ont protégé les prix, mais 90 % des aides n'étaient pas ciblées.*
+- **Accroche (0 à 3 s).** On a déjà essayé. La Cour des comptes a fait le bilan.
+- **Corps (3 à 24 s).** Pendant la crise de l'énergie, l'État a baissé les prix pour tout le monde. La Cour des comptes a relevé que 90 % des aides n'étaient pas ciblées selon les revenus. Et on a consommé plus d'essence et de gazole.
+- **Chute (24 à 30 s).** Une aide pour tous coûte cher et aide peu ceux qui en ont besoin. Ciblons.
+- **À l'écran.** « 90 % des aides non ciblées » ; en bas : Cour des comptes, mars 2024, synthèse p. 7.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; une facture d'énergie posée sur la table de la cuisine.
+
+**Riposte 3 : la meilleure alternative.** *Sortir du pétrole plutôt que le subventionner : Édouard Philippe veut électrifier les usages, avec la même aide pour une voiture électrique d'occasion que pour une neuve.*
+- **Accroche (0 à 3 s).** Baisser la facture, c'est d'abord moins dépendre du pétrole.
+- **Corps (3 à 24 s).** Baisser la TVA, c'est continuer à payer le pétrole importé. Édouard Philippe veut électrifier nos usages avec une électricité produite en France. Il propose la même aide pour une voiture électrique d'occasion que pour une neuve.
+- **Chute (24 à 30 s).** Moins de pétrole importé, c'est une facture plus basse, et pour longtemps.
+- **À l'écran.** « Même aide, neuf ou occasion » ; en bas : edouardphilippe.fr, programme Énergie, 18 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une voiture électrique d'occasion en charge sur un parking.
+
+**Position d'Édouard.** Sur son site de campagne (mise à jour du 18 novembre 2026), Édouard Philippe veut « électrifier massivement nos usages pour sortir du pétrole et du gaz ». Il ajoute que « cela ne doit pas se faire au détriment du pouvoir d'achat des Français, qui seront accompagnés et soutenus ». Il veut « verser la même aide pour l'achat d'une voiture électrique d'occasion que pour une neuve » ([programme Énergie](https://www.edouardphilippe.fr/programme/energie)). À vérifier : aucune position sur la TVA sur l'énergie n'a été trouvée dans son programme pendant cette veille.
+
+**Sources.** [Groupe RN, contre-budget 2026, conférence de presse du 23 octobre 2025, p. 4 et 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf) ; [RN, programme de juin 2024, p. 4](https://rassemblementnational.fr/documents/202406-programme.pdf) ; [Outre-mer La 1ère, « Marine Le Pen à La Réunion : la candidate du Rassemblement national est l'invitée du JT de Réunion La 1ère », 15 décembre 2026](https://la1ere.franceinfo.fr/reunion/marine-le-pen-a-la-reunion-la-candidate-du-rassemblement-national-est-l-invitee-du-jt-de-reunion-la-1ere-1767677.html) ; [Ministère de la Transition écologique, « Cours, prix et marges des produits pétroliers », 18 décembre 2026, p. 6](https://www.ecologie.gouv.fr/sites/default/files/documents/NPG-2026.12.18.pdf) ; [Ministère de l'Économie, réponse à la question écrite n° 14622, JO du 11 juin 2024](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE14622) ; [Conseil de l'Union européenne, directive (UE) 2022/542 sur les taux de TVA, texte 5442/22, 29 mars 2022, p. 25 et 38](https://data.consilium.europa.eu/doc/document/ST-5442-2022-INIT/fr/pdf) ; [Ministère de la Transition écologique, guide 2026 sur la fiscalité des énergies, juillet 2026, p. 6](https://www.ecologie.gouv.fr/sites/default/files/documents/Guide%202026%20sur%20fiscalit%C3%A9%20des%20%C3%A9nergies.pdf) ; [Cour des comptes, « Les mesures exceptionnelles de lutte contre la hausse des prix de l'énergie », synthèse, 15 mars 2024, p. 7 et 13](https://www.ccomptes.fr/sites/default/files/2024-03/20240315_synthese-Mesures-exceptionnelles-lutte-contre-hausse-prix-energie.pdf) ; [Édouard Philippe, programme Énergie, 18 novembre 2026](https://www.edouardphilippe.fr/programme/energie)
+
 ### LFI : la cantine gratuite chiffrée à 3,6 Md€, quand les familles paient déjà environ 6 Md€ par an
 
 *LFI · Dépenses sociales · 24 décembre 2026 · [Contre-budget de LFI « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026, p. 9](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf)*
