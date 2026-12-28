@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### RN : « rétablir totalement » l'abattement de 10 % des retraités, une niche de 5,6 Md€ dont près de 30 % va aux 10 % de foyers les plus aisés
+
+*RN · Impôts et retraites · 28 décembre 2026 · [Marine Le Pen sur X, 8 décembre 2026, rapportée par LCP](https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au)*
+
+**Ce qu'ils proposent.** Le 8 décembre 2026, Marine Le Pen annonce que le RN veut « rétablir totalement » l'abattement de 10 % sur les pensions. Selon elle, le plafond à 1 000 euros « représentera une hausse d'impôts de 3,7 milliards d'euros » (LCP). Le 9 décembre, le groupe RN dépose un amendement qui supprime l'article 3 du budget 2027 et finance la mesure par une nouvelle taxe sur le tabac (franceinfo, 10 décembre 2026).
+
+**Ce que disent les chiffres.** Aujourd'hui, l'abattement est plafonné à 4 439 euros par foyer. Le 24 novembre 2026, le Sénat l'a ramené à 1 000 euros, par 175 voix contre 161 (Public Sénat). Cette niche coûte 5,6 Md€ en 2026, contre 4,1 Md€ en 2015, soit 36 % de plus (Sénat, rapport général du 19 novembre 2026, d'après le rapport sur les voies et moyens). Sur les revenus de 2024, les 10 % de foyers les plus aisés, au-delà de 59 112 euros de revenu fiscal, captent 28,8 % du coût, soit 1,54 Md€. Les trois derniers déciles en reçoivent près des deux tiers. Les 20 % de foyers les plus modestes en reçoivent 2 M€ en tout, car ils ne paient pas l'impôt sur le revenu (même rapport). Le gain moyen est de 617 euros par foyer, et de 1 020 euros pour les plus aisés. La commission des finances du Sénat rappelle que l'abattement compense des « frais professionnels », alors que les retraités n'en ont « aucun ». Elle cite l'Institut des politiques publiques : parmi la baisse des pensions, la hausse de la CSG et la suppression de l'abattement, c'est cette dernière qui présente « le profil le plus redistributif ».
+
+**Riposte 1 : le chiffre.** *Près de 30 % de cette niche va aux 10 % de foyers les plus aisés.*
+- **Accroche (0 à 3 s).** Cette aide aux retraités profite d'abord aux plus aisés.
+- **Corps (3 à 24 s).** Le RN veut rétablir tout l'abattement de 10 % sur les pensions. Cet abattement coûte 5,6 milliards par an. Les 10 % de foyers les plus aisés en touchent près de 30 %.
+- **Chute (24 à 30 s).** Avant de rendre 5,6 milliards, la question à poser : à qui va l'argent ?
+- **À l'écran.** « 30 % pour les 10 % les plus aisés » ; en bas : Sénat, rapport général, 19 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; un avis d'impôt posé sur une table.
+
+**Riposte 2 : l'exemple.** *Un retraité modeste ne gagne rien, un foyer aisé gagne 1 020 euros par an en moyenne.*
+- **Accroche (0 à 3 s).** Petite retraite : zéro euro. Grosse retraite : mille euros.
+- **Corps (3 à 24 s).** L'abattement baisse l'impôt sur le revenu. Les retraités modestes ne paient pas cet impôt, ils ne gagnent donc rien. Les 20 % de foyers les plus modestes se partagent 2 millions, sur plus de 5 milliards.
+- **Chute (24 à 30 s).** Une aide utile vise ceux qui ont du mal à finir le mois. Pas ceux qui paient le plus d'impôt.
+- **À l'écran.** « Modestes : 2 M€ sur 5,3 Md€ » ; en bas : Sénat, rapport général, 19 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; deux enveloppes de pension côte à côte, une épaisse, une fine.
+
+**Riposte 3 : la meilleure alternative.** *Aider les retraités modestes de façon ciblée, plutôt que par une baisse d'impôt qui ne les touche pas : à vérifier avec le programme.*
+- **Accroche (0 à 3 s).** Aider les retraités, oui. Mais lesquels ?
+- **Corps (3 à 24 s).** Un abattement fiscal ne sert à rien à qui ne paie pas d'impôt. Le Conseil des prélèvements obligatoires juge plus adaptée une aide ciblée sur les retraités modestes. Le taux de pauvreté des retraités est de 10 %, contre 15 % pour l'ensemble des Français.
+- **Chute (24 à 30 s).** Chaque euro public doit aller d'abord à ceux qui en ont besoin.
+- **À l'écran.** « Cibler les retraités modestes » ; en bas : Sénat, rapport général, 19 novembre 2026, citant le CPO.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; sur un banc, devant un bureau de poste.
+
+**Position d'Édouard.** Sur son site de campagne (mise à jour du 18 novembre 2026), Édouard Philippe s'engage à « ne créer aucun nouvel impôt pendant cinq ans » ([programme Finances publiques](https://www.edouardphilippe.fr/programme/comptes-publics)). Il « exclut toute baisse des pensions » ([programme Retraites](https://www.edouardphilippe.fr/programme/retraites)). À vérifier : aucune position sur l'abattement de 10 % des retraités n'a été trouvée dans son programme pendant cette veille.
+
+**Sources.** [LCP, « Budget 2027 : après le recours au 49.3, Marine Le Pen met la pression sur le gouvernement au sujet de l'abattement fiscal des retraités », 8 décembre 2026](https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au) ; [franceinfo, « Budget 2027 : ce que le RN réclame pour préserver la niche fiscale des retraités », 10 décembre 2026](https://www.franceinfo.fr/economie/budget/info-franceinfo-budget-2027-ce-que-le-rn-reclame-pour-preserver-la-niche-fiscale-des-retraites_8323857.html) ; [Public Sénat, « Budget 2027 : coup de théâtre, le Sénat renonce à supprimer l'abattement de 10 % des retraités », 24 novembre 2026](https://www.publicsenat.fr/actualites/politique/budget-2027-coup-de-theatre-le-senat-renonce-a-supprimer-labattement-de-10-des-retraites) ; [Sénat, rapport général n° 156 (2026-2027), tome II, fascicule 1, article 3, 19 novembre 2026](https://www.senat.fr/rap/l26-156-21/l26-156-212.html) ; [Édouard Philippe, programme Finances publiques, 18 novembre 2026](https://www.edouardphilippe.fr/programme/comptes-publics) ; [Édouard Philippe, programme Retraites, 18 novembre 2026](https://www.edouardphilippe.fr/programme/retraites)
+
 ### RN : la TVA sur l'énergie à 5,5 %, 10,96 Md€ par an, quand le droit européen interdit le taux réduit sur l'essence et le fioul
 
 *RN · Prix de l'énergie · 25 décembre 2026 · [Contre-budget 2026 du groupe RN, 23 octobre 2025, p. 4 et 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf)*
