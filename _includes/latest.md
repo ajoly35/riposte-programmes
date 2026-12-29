@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### LFI : 22 Md€ attendus du rabot des niches « les plus injustes », sans liste écrite, soit un cinquième de toutes les niches fiscales
+
+*LFI · Impôts · 29 décembre 2026 · [Contre-budget de LFI « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026, p. 13](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf)*
+
+**Ce qu'ils proposent.** Le 14 octobre 2026, LFI annonce le « rabotage et suppression des niches fiscales et sociales les plus injustes dont le coût a explosé (22 milliards d'euros en 2027) » (contre-budget, p. 13). Le document ne donne ni la liste des niches visées, ni le partage entre niches fiscales et niches sociales. Selon LCP, qui rend compte de la conférence de presse du même jour, LFI cite le crédit d'impôt recherche et le pacte Dutreil.
+
+**Ce que disent les chiffres.** Les niches fiscales ont coûté 105,6 Md€ en 2025, contre 54,6 Md€ en 2005 (Cour des comptes, note de novembre 2026). LFI en attend donc 22 Md€, soit environ un cinquième du total. Les deux niches citées pèsent ensemble un peu plus de 12 Md€ en 2025 : 8,07 Md€ pour le crédit d'impôt recherche, la plus coûteuse, et 4 Md€ pour le pacte Dutreil (même note, tableau n° 1). Les supprimer en entier ne donnerait donc qu'un peu plus de la moitié des 22 Md€. La seule revue complète des niches date de 2011 : parmi les 94 niches de plus de 100 M€, 25 % avaient été jugées inefficaces, pour « près de 11 Md€ » (même note). Le contre-budget annonce aussi la fin des exonérations de cotisations au-dessus de 2 Smic (p. 14), sans chiffre à part : la somme des recettes affichées atteint déjà les 106,4 Md€ du bilan sans cette ligne.
+
+**Riposte 1 : le chiffre.** *22 Md€, c'est un cinquième de toutes les niches fiscales, et aucune n'est nommée dans le document.*
+- **Accroche (0 à 3 s).** 22 milliards. Mais pris sur quelles niches ?
+- **Corps (3 à 24 s).** LFI veut raboter les niches fiscales « les plus injustes ». Toutes les niches ensemble coûtent 105,6 milliards. LFI en attend 22, soit un cinquième, sans écrire lesquelles.
+- **Chute (24 à 30 s).** Un chiffre sans liste ne se vérifie pas. La question à poser : quelles niches, et pour combien chacune ?
+- **À l'écran.** « 22 Md€ : quelles niches ? » ; en bas : LFI, contre-budget, p. 13 ; Cour des comptes, novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une feuille de budget avec une ligne vide.
+
+**Riposte 2 : l'exemple.** *En 2011, la revue complète des niches a jugé inefficaces des niches pesant près de 11 Md€, deux fois moins que l'objectif de LFI.*
+- **Accroche (0 à 3 s).** La dernière fois qu'on a tout passé au crible, c'était en 2011.
+- **Corps (3 à 24 s).** Cette année-là, l'État a examiné toutes les grandes niches. Un quart ont été jugées inefficaces. Elles pesaient près de 11 milliards.
+- **Chute (24 à 30 s).** LFI en promet deux fois plus. Alors il faut dire où, niche par niche.
+- **À l'écran.** « 2011 : 11 Md€ jugés inefficaces » ; en bas : Cour des comptes, note de novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; un classeur d'archives ouvert sur une table.
+
+**Riposte 3 : la meilleure alternative.** *À vérifier avec le programme. Piste publique : la Cour des comptes propose un plafond pour le coût total des niches, et une évaluation avant toute reconduction.*
+- **Accroche (0 à 3 s).** Pour tenir les niches, il y a une méthode.
+- **Corps (3 à 24 s).** La Cour des comptes propose un plafond sur le coût total des niches. En cas de dépassement, on corrige l'année suivante. Et chaque grande niche n'est reconduite qu'après une évaluation.
+- **Chute (24 à 30 s).** D'abord mesurer chaque niche, puis supprimer celles qui ne marchent pas. C'est vérifiable.
+- **À l'écran.** « Plafonner, évaluer, puis trancher » ; en bas : Cour des comptes, novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une règle posée sur une pile de formulaires.
+
+**Position d'Édouard.** Sur son site de campagne (mise à jour du 18 novembre 2026), Édouard Philippe « défend le maintien du pacte Dutreil, qui facilite la transmission des entreprises familiales » ([programme Entreprises](https://www.edouardphilippe.fr/programme/entreprises)). À vérifier : aucune position sur les niches fiscales en général ni sur le crédit d'impôt recherche n'a été trouvée dans son programme pendant cette veille.
+
+**Sources.** [LFI, contre-budget « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026, p. 13 et 14](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf) ; [LCP, « Contre-budget : LFI propose 106,4 milliards d'euros de recettes supplémentaires et 81,7 milliards de dépenses nouvelles », 14 octobre 2026](https://lcp.fr/actualites/contre-budget-lfi-propose-1064-milliards-d-euros-de-recettes-supplementaires-et-817) ; [Cour des comptes, note thématique « Les dépenses fiscales », novembre 2026](https://www.ccomptes.fr/sites/default/files/2026-11/20261109-note-structurelle-Depenses-fiscales.pdf) ; [Édouard Philippe, programme Entreprises, 18 novembre 2026](https://www.edouardphilippe.fr/programme/entreprises)
+
 ### RN : « rétablir totalement » l'abattement de 10 % des retraités, une niche de 5,6 Md€ dont près de 30 % va aux 10 % de foyers les plus aisés
 
 *RN · Impôts et retraites · 28 décembre 2026 · [Marine Le Pen sur X, 8 décembre 2026, rapportée par LCP](https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au)*
