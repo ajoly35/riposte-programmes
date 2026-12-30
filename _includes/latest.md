@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### RN : 9 Md€ d'économies sur la contribution de la France à l'UE, près de 30 % d'une somme que la France ne peut pas baisser seule
+
+*RN · Budget européen · 30 décembre 2026 · [Contre-budget 2026 du groupe RN, 23 octobre 2025, p. 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf)*
+
+**Ce qu'ils proposent.** Le contre-budget du groupe RN du 23 octobre 2025 inscrit une « Baisse de la contribution de la France à l'UE » de 8,7 Md€ (p. 7). Le 6 octobre 2026, en présentant la trajectoire du quinquennat, Jordan Bardella cite « 9 milliards d'euros sur notre contribution à l'Union européenne » (Public Sénat). En juin 2024, il parlait de « deux à trois milliards d'euros » (Public Sénat, 25 juin 2024).
+
+**Ce que disent les chiffres.** La contribution de la France passe surtout par un prélèvement sur les recettes de l'État. Il est de 28,44 Md€ dans la loi de finances pour 2026 et de 30,9 Md€ dans le projet pour 2027 (Sénat, note de présentation du 3 novembre 2026, p. 6 ; note du 19 novembre 2026, p. 1). Les 9 Md€ en représentent donc près de 30 %. Ce montant découle du cadre budgétaire européen 2021-2027, adopté à l'unanimité, et de la décision sur les ressources propres, ratifiée par la loi du 8 février 2021 (note du 19 novembre 2026, p. 1 et 2). Selon le Sénat, une baisse décidée seule par la France la mettrait « en situation d'infraction » : pénalités de retard, recours devant la Cour de justice de l'Union, puis sanctions financières possibles (note du 19 novembre 2026, p. 3). Les rabais se négocient dans le cadre de sept ans. Les cinq pays qui en ont un reçoivent ensemble 5,7 Md€ en 2026 : Allemagne 2,2, Pays-Bas 1,8, Suède 1,0, Autriche 0,4, Danemark 0,3 (note de présentation, p. 6). La France est le premier bénéficiaire de la politique agricole commune, avec près de 10 Md€ par an. Le Sénat prévient qu'un rabais français se paierait sans doute par une baisse de ces aides (note du 19 novembre 2026, p. 3).
+
+**Riposte 1 : le chiffre.** *Le RN veut retirer près de 30 % d'une contribution que la France s'est engagée à verser jusqu'en 2027.*
+- **Accroche (0 à 3 s).** 9 milliards d'économies. Sur une facture déjà signée.
+- **Corps (3 à 24 s).** Le RN veut baisser de près de 30 % ce que la France verse à l'Europe. Or ce montant découle d'un accord pris à l'unanimité pour sept ans, ratifié par notre Parlement.
+- **Chute (24 à 30 s).** Ne pas payer, c'est s'exposer à des sanctions. La question à poser : où trouver ces 9 milliards autrement ?
+- **À l'écran.** « 9 Md€ sur 30,9 : près de 30 % » ; en bas : RN, contre-budget, p. 7 ; Sénat, note du 19 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une facture signée posée sur une table.
+
+**Riposte 2 : l'exemple.** *Les cinq pays qui ont un rabais reçoivent ensemble 5,7 Md€ : le RN en veut 9 pour la France seule.*
+- **Accroche (0 à 3 s).** L'Allemagne a un rabais. La France aussi pourrait en avoir un ?
+- **Corps (3 à 24 s).** Cinq pays ont obtenu un rabais pour 2021 à 2027. À eux cinq, ils reçoivent 5,7 milliards en 2026. Le RN en demande plus pour la France seule.
+- **Chute (24 à 30 s).** Et un rabais se négocie. En face, nos 10 milliards d'aides agricoles seraient sur la table.
+- **À l'écran.** « 5 pays : 5,7 Md€. RN : 9 Md€ » ; en bas : Sénat, note de présentation, 3 novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; cinq petites piles de pièces face à une grosse pile.
+
+**Riposte 3 : la meilleure alternative.** *À vérifier avec le programme. Piste publique : le Sénat demande de peser dans la négociation du budget européen 2028-2034, avec de nouvelles ressources propres et la fin de tous les rabais.*
+- **Accroche (0 à 3 s).** Pour payer moins, il faut négocier au bon moment.
+- **Corps (3 à 24 s).** Le prochain budget européen, de 2028 à 2034, se négocie en ce moment. Sans nouvelles recettes européennes, notre part monterait à 42 milliards par an, selon le Sénat. Le Sénat demande aussi la fin des rabais des autres pays, que la France finance (note de présentation, p. 7).
+- **Chute (24 à 30 s).** Le vrai levier, c'est la table de négociation. Pas un refus de payer.
+- **À l'écran.** « Négocier 2028-2034, pas refuser » ; en bas : Sénat, notes de novembre 2026.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une table de réunion avec des chaises vides.
+
+**Position d'Édouard.** À vérifier : aucune position sur la contribution de la France au budget européen n'a été trouvée sur son site de campagne (pages du programme, mise à jour du 21 décembre 2026) pendant cette veille.
+
+**Sources.** [Groupe RN, contre-budget 2026, conférence de presse du 23 octobre 2025, p. 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf) ; [Public Sénat, « 140 milliards d'euros d'économies d'ici 2032 : "l'effort radical" proposé par Marine Le Pen », 6 octobre 2026](https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f) ; [Public Sénat, « Diminuer la part française au budget de l'Union, la promesse incertaine du Rassemblement national », 25 juin 2024](https://www.publicsenat.fr/actualites/politique/diminuer-la-part-francaise-au-budget-de-lunion-la-promesse-incertaine-du-rassemblement-national) ; [Sénat, note d'actualité n° 80 « Quelques vérités sur la contribution de la France au budget de l'Union européenne », 19 novembre 2026, p. 1 à 3 et 6](https://www.senat.fr/fileadmin/cru-1794931274/Europe_et_international/Europe/Notes/Note_d_actualites_PSR-UEplf2027.pdf) ; [Sénat, commission des finances, note de présentation « Participation de la France au budget de l'Union européenne », PLF 2027, 3 novembre 2026, p. 6 et 7](https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/NP/NP_Affaires_europeennes_PLF_2027.pdf)
+
 ### LFI : 22 Md€ attendus du rabot des niches « les plus injustes », sans liste écrite, soit un cinquième de toutes les niches fiscales
 
 *LFI · Impôts · 29 décembre 2026 · [Contre-budget de LFI « Comment nous allons remettre de l'ordre dans les comptes publics », 14 octobre 2026, p. 13](https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf)*
