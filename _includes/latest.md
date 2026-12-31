@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### RN : 7,2 Md€ d'économies en supprimant le soutien à l'éolien et au solaire, plus que tout ce que l'État prévoyait de leur verser en 2026
+
+*RN · Énergie · 31 décembre 2026 · [Contre-budget 2026 du groupe RN, 23 octobre 2025, p. 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf)*
+
+**Ce qu'ils proposent.** Le contre-budget du groupe RN du 23 octobre 2025 inscrit la « Suppression des tarifs préférentiels de rachat d'électricité (énergies intermittentes) », pour 7,2 Md€ d'économies en 2026 (p. 7). Le document ne dit pas si les contrats déjà signés sont visés.
+
+**Ce que disent les chiffres.** En juillet 2025, la Commission de régulation de l'énergie (CRE) prévoyait pour 2026 un soutien de 6,61 Md€ à l'éolien et au solaire en métropole : 1,30 Md€ pour l'éolien terrestre, 0,92 Md€ pour l'éolien en mer et 4,39 Md€ pour le photovoltaïque (délibération du 10 juillet 2025, p. 6). Les 7,2 Md€ du RN dépassent donc tout ce qui était prévu pour ces filières. Le chiffre ne peut être atteint qu'en cessant aussi de payer les contrats en cours. Une partie de ces contrats est ancienne : les installations solaires d'avant le moratoire de 2010 pèsent encore près de 2 Md€ par an en 2026 et 2027, et la plupart de ces contrats prennent fin avant 2033 (délibération du 15 juillet 2026, p. 8). Le soutien marche dans les deux sens. Quand les prix de gros ont flambé, ces contrats, avec ceux de la cogénération au gaz, ont rapporté 5,5 Md€ de recettes au titre de 2022 et 2023 (même délibération, p. 9). En 2023, l'éolien terrestre a ainsi reversé 3,42 Md€ (délibération du 10 juillet 2025, p. 6). Pour 2027, la CRE prévoit 7,29 Md€ de soutien à l'éolien et au solaire (délibération du 15 juillet 2026, p. 7).
+
+**Riposte 1 : le chiffre.** *7,2 Md€, c'est plus que tout le soutien prévu en 2026 pour l'éolien et le solaire : 6,61 Md€.*
+- **Accroche (0 à 3 s).** 7,2 milliards d'économies. Sur une dépense de 6,6.
+- **Corps (3 à 24 s).** Le RN veut supprimer les tarifs de rachat de l'éolien et du solaire. Pour 2026, la CRE prévoyait 6,6 milliards de soutien à ces filières. Pour économiser plus, il faudrait arrêter de payer aussi les contrats déjà signés.
+- **Chute (24 à 30 s).** La question à poser : le RN veut-il rompre ces contrats, et à quel prix ?
+- **À l'écran.** « Économie : 7,2. Dépense : 6,6 » ; en bas : RN, contre-budget, p. 7 ; CRE, 10 juillet 2025.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; une éolienne au loin, derrière une fenêtre.
+
+**Riposte 2 : l'exemple.** *Pendant la crise des prix, ces contrats ont rapporté 5,5 Md€ à l'État.*
+- **Accroche (0 à 3 s).** En 2022 et 2023, l'éolien a payé l'État.
+- **Corps (3 à 24 s).** Le soutien aux renouvelables marche dans les deux sens. Quand les prix de l'électricité ont flambé, ces contrats ont rapporté 5,5 milliards au budget, selon la CRE. Les supprimer, c'est aussi perdre ce bouclier.
+- **Chute (24 à 30 s).** La bonne question n'est pas « payer ou non ». C'est « payer au juste prix ».
+- **À l'écran.** « 2022-2023 : 5,5 Md€ rendus à l'État » ; en bas : CRE, délibération du 15 juillet 2026, p. 9.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; une facture d'électricité de 2022 en main.
+
+**Riposte 3 : la meilleure alternative.** *À vérifier avec le programme. Piste publique : la CRE recommande de mieux régler les contrats plutôt que de les supprimer.*
+- **Accroche (0 à 3 s).** On peut payer moins les renouvelables, sans tout casser.
+- **Corps (3 à 24 s).** La CRE propose d'arrêter plus d'installations quand les prix deviennent négatifs. Elle chiffre le gain possible à 100 millions par an. Elle propose aussi d'adapter le soutien aux nouveaux grands panneaux solaires couplés à une batterie.
+- **Chute (24 à 30 s).** Réduire la facture, oui. En réglant les contrats, pas en les déchirant.
+- **À l'écran.** « Mieux régler, pas déchirer » ; en bas : CRE, délibération du 15 juillet 2026, p. 10 et 11.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; un compteur électrique en arrière-plan.
+
+**Position d'Édouard.** À vérifier : aucune position publique sur le soutien à l'éolien et au solaire n'a été trouvée pendant cette veille.
+
+**Sources.** [Groupe RN, contre-budget 2026, conférence de presse du 23 octobre 2025, p. 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf) ; [CRE, délibération n° 2025-180 du 10 juillet 2025 sur les charges de service public de l'énergie à compenser en 2026, p. 6](https://www.cre.fr/fileadmin/Documents/Deliberations/2025/250710_2025-180_CSPE_2025-2026.pdf) ; [CRE, délibération n° 2026-149 du 15 juillet 2026 sur les charges de service public de l'énergie à compenser en 2027, p. 7 à 11](https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260715_2026-149_CSPE_2026-2027.pdf)
+
 ### RN : 9 Md€ d'économies sur la contribution de la France à l'UE, près de 30 % d'une somme que la France ne peut pas baisser seule
 
 *RN · Budget européen · 30 décembre 2026 · [Contre-budget 2026 du groupe RN, 23 octobre 2025, p. 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf)*
