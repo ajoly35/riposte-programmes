@@ -1,5 +1,38 @@
 Les propositions des programmes du RN et de LFI, du plus récent au plus ancien. Chaque chiffre est vérifié sur le document d'origine. Chaque entrée donne trois ripostes, écrites pour une vidéo verticale de 30 secondes.
 
+### RN : 6 Md€ de recettes attendues en « rebudgétisant » les certificats d'économies d'énergie, une quasi-taxe payée sur la facture
+
+*RN · Énergie · 1er janvier 2027 · [Contre-budget 2026 du groupe RN, 23 octobre 2025, p. 3 et 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf)*
+
+**Ce qu'ils proposent.** Le contre-budget du groupe RN du 23 octobre 2025 inscrit la « Rebudgétisation des Certificats d'économie d'énergie » pour 6 Md€ de recettes nouvelles en 2026 (p. 3 et 7). Le document ne dit pas qui paiera ces 6 Md€, ni qui financera les travaux que ces certificats paient aujourd'hui.
+
+**Ce que disent les chiffres.** Les certificats d'économies d'énergie (CEE) obligent les vendeurs d'énergie à financer des travaux d'économies. Selon la Cour des comptes, ils répercutent ce coût dans leurs prix : le dispositif « équivaut au plan économique à une taxe sur les consommations d'énergie » (rapport de juillet 2024, p. 11). Il a coûté de l'ordre de 6 Md€ par an en moyenne en 2022 et 2023 (p. 11). Les ménages en paient 65 %, soit 164 € par ménage en 2023, contre 120 € en 2022 (p. 57). Cet argent ne passe pas par le budget de l'État : il finance directement des travaux, dont plus de 4 Md€ d'aides à la rénovation des logements selon l'annexe au projet de loi de finances pour 2024 (p. 27). Pour que 6 Md€ entrent dans le budget, il faut donc soit prélever ces 6 Md€ comme un impôt sur l'énergie, soit garder le prélèvement et ne plus financer les travaux. Dans le même contre-budget, le RN baisse la TVA sur l'énergie de 10,96 Md€ (p. 7). La Cour a étudié la conversion des CEE en « contribution financière obligatoire » : elle prévient qu'elle poserait « la question de son acceptabilité » (p. 90 et 91).
+
+**Riposte 1 : le chiffre.** *Les 6 Md€ du RN existent déjà : ce sont 164 € par ménage, payés sur la facture d'énergie.*
+- **Accroche (0 à 3 s).** 6 milliards de recettes nouvelles. Payés par qui ?
+- **Corps (3 à 24 s).** Le RN veut faire entrer dans le budget les certificats d'économies d'énergie. Ce dispositif est déjà payé par vous, sur vos factures et à la pompe. La Cour des comptes l'estime à 164 euros par ménage en 2023.
+- **Chute (24 à 30 s).** La question à poser : ces 6 milliards, c'est un nouvel impôt sur l'énergie ?
+- **À l'écran.** « 6 Md€ = 164 € par ménage » ; en bas : RN, contre-budget, p. 7 ; Cour des comptes, juillet 2024, p. 57.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; un ticket de carburant à la main.
+
+**Riposte 2 : l'exemple.** *Le RN baisse la TVA sur l'énergie et encaisse une quasi-taxe sur la même facture.*
+- **Accroche (0 à 3 s).** Une main baisse la facture. L'autre la reprend.
+- **Corps (3 à 24 s).** Le RN baisse la TVA sur l'énergie de près de 11 milliards. Dans le même budget, il compte 6 milliards tirés d'un prélèvement qui passe par les prix de l'énergie. Pour la Cour des comptes, ce prélèvement équivaut à une taxe.
+- **Chute (24 à 30 s).** Avant de promettre une baisse, il faut dire ce qu'on reprend.
+- **À l'écran.** « − 10,96 Md€ de TVA, + 6 Md€ de CEE » ; en bas : RN, contre-budget, p. 7 ; Cour des comptes, p. 11.
+- **Plan.** Vertical 9:16, plan poitrine, sous-titres ; une facture de gaz posée sur une table, deux mains de chaque côté.
+
+**Riposte 3 : la meilleure alternative.** *À vérifier avec le programme. Piste publique : la Cour des comptes demande d'asseoir les CEE sur les économies réelles et de mieux les cibler.*
+- **Accroche (0 à 3 s).** Ce dispositif coûte cher. Il faut le réparer, pas l'encaisser.
+- **Corps (3 à 24 s).** La Cour estime qu'au mieux un tiers des certificats donne de vraies économies d'énergie. Elle demande de payer sur les économies réelles, mesurées et publiées. Elle propose aussi de cibler les ménages modestes et de renforcer la lutte contre la fraude.
+- **Chute (24 à 30 s).** Moins payer sur sa facture, oui. Pour des travaux qui marchent vraiment.
+- **À l'écran.** « Payer les économies réelles » ; en bas : Cour des comptes, juillet 2024, p. 88 et 91.
+- **Plan.** Vertical 9:16, plan poitrine, regard caméra, sous-titres ; des fenêtres isolées derrière soi.
+
+**Position d'Édouard.** À vérifier : aucune position publique sur les certificats d'économies d'énergie n'a été trouvée pendant cette veille.
+
+**Sources.** [Groupe RN, contre-budget 2026, conférence de presse du 23 octobre 2025, p. 3 et 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf) ; [Cour des comptes, « Les certificats d'économies d'énergie », communication à la commission des finances de l'Assemblée nationale, juillet 2024, p. 11, 27, 57, 88, 90 et 91](https://www.vie-publique.fr/files/rapport/pdf/295401.pdf)
+
 ### RN : 7,2 Md€ d'économies en supprimant le soutien à l'éolien et au solaire, plus que tout ce que l'État prévoyait de leur verser en 2026
 
 *RN · Énergie · 31 décembre 2026 · [Contre-budget 2026 du groupe RN, 23 octobre 2025, p. 7](https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf)*
